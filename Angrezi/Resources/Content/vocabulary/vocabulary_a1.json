@@ -1,0 +1,952 @@
+[
+  {
+    "id": "voc_hello_001",
+    "english_word": "hello",
+    "hindi_translation": "नमस्ते",
+    "hindi_transliteration": "namaste",
+    "phonetic_ipa": "/həˈloʊ/",
+    "phonetic_simple": "heh-LOW",
+    "hindi_pronunciation_guide": "हेलो",
+    "part_of_speech": "interjection",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["greetings"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "Hello, how are you?", "hi": "नमस्ते, आप कैसे हैं?", "transliteration": "namaste, aap kaise hain?", "level": "A1" }
+    ],
+    "related_words": ["hi", "hey"],
+    "common_collocations": ["hello there", "say hello"]
+  },
+  {
+    "id": "voc_hi_002",
+    "english_word": "hi",
+    "hindi_translation": "नमस्ते",
+    "hindi_transliteration": "namaste",
+    "phonetic_ipa": "/haɪ/",
+    "phonetic_simple": "HAI",
+    "hindi_pronunciation_guide": "हाय",
+    "part_of_speech": "interjection",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["greetings"],
+    "tags": ["common", "informal", "daily-use"],
+    "example_sentences": [
+      { "en": "Hi! Nice to meet you.", "hi": "हाय! आपसे मिलकर खुशी हुई।", "transliteration": "haay! aapse milkar khushi hui.", "level": "A1" }
+    ],
+    "related_words": ["hello", "hey"],
+    "common_collocations": ["hi there", "oh hi"]
+  },
+  {
+    "id": "voc_goodbye_003",
+    "english_word": "goodbye",
+    "hindi_translation": "अलविदा",
+    "hindi_transliteration": "alvida",
+    "phonetic_ipa": "/ɡʊdˈbaɪ/",
+    "phonetic_simple": "gud-BAI",
+    "hindi_pronunciation_guide": "गुडबाय",
+    "part_of_speech": "interjection",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["greetings"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "Goodbye! See you tomorrow.", "hi": "अलविदा! कल मिलते हैं।", "transliteration": "alvida! kal milte hain.", "level": "A1" }
+    ],
+    "related_words": ["bye", "see you"],
+    "common_collocations": ["say goodbye", "goodbye for now"]
+  },
+  {
+    "id": "voc_good_morning_004",
+    "english_word": "good morning",
+    "hindi_translation": "सुप्रभात",
+    "hindi_transliteration": "suprabhat",
+    "phonetic_ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+    "phonetic_simple": "gud MOR-ning",
+    "hindi_pronunciation_guide": "गुड मॉर्निंग",
+    "part_of_speech": "interjection",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["greetings"],
+    "tags": ["common", "formal", "daily-use"],
+    "example_sentences": [
+      { "en": "Good morning! Did you sleep well?", "hi": "सुप्रभात! क्या आपकी नींद अच्छी रही?", "transliteration": "suprabhat! kya aapki neend achhi rahi?", "level": "A1" }
+    ],
+    "related_words": ["good afternoon", "good evening"],
+    "common_collocations": ["good morning everyone", "very good morning"]
+  },
+  {
+    "id": "voc_good_night_005",
+    "english_word": "good night",
+    "hindi_translation": "शुभ रात्रि",
+    "hindi_transliteration": "shubh ratri",
+    "phonetic_ipa": "/ɡʊd naɪt/",
+    "phonetic_simple": "gud NAIT",
+    "hindi_pronunciation_guide": "गुड नाइट",
+    "part_of_speech": "interjection",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["greetings"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "Good night, sleep well!", "hi": "शुभ रात्रि, अच्छी नींद लें!", "transliteration": "shubh ratri, achhi neend lein!", "level": "A1" }
+    ],
+    "related_words": ["good evening", "goodbye"],
+    "common_collocations": ["good night everyone", "say good night"]
+  },
+  {
+    "id": "voc_yes_006",
+    "english_word": "yes",
+    "hindi_translation": "हाँ",
+    "hindi_transliteration": "haan",
+    "phonetic_ipa": "/jɛs/",
+    "phonetic_simple": "YES",
+    "hindi_pronunciation_guide": "येस",
+    "part_of_speech": "adverb",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words"],
+    "tags": ["common", "daily-use", "essential"],
+    "example_sentences": [
+      { "en": "Yes, I understand.", "hi": "हाँ, मैं समझती हूँ।", "transliteration": "haan, main samajhti hoon.", "level": "A1" }
+    ],
+    "related_words": ["yeah", "okay"],
+    "common_collocations": ["yes please", "yes of course"]
+  },
+  {
+    "id": "voc_no_007",
+    "english_word": "no",
+    "hindi_translation": "नहीं",
+    "hindi_transliteration": "nahin",
+    "phonetic_ipa": "/noʊ/",
+    "phonetic_simple": "NO",
+    "hindi_pronunciation_guide": "नो",
+    "part_of_speech": "adverb",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words"],
+    "tags": ["common", "daily-use", "essential"],
+    "example_sentences": [
+      { "en": "No, thank you.", "hi": "नहीं, धन्यवाद।", "transliteration": "nahin, dhanyavaad.", "level": "A1" }
+    ],
+    "related_words": ["not", "never"],
+    "common_collocations": ["no thanks", "no problem"]
+  },
+  {
+    "id": "voc_please_008",
+    "english_word": "please",
+    "hindi_translation": "कृपया",
+    "hindi_transliteration": "kripaya",
+    "phonetic_ipa": "/pliːz/",
+    "phonetic_simple": "PLEEZ",
+    "hindi_pronunciation_guide": "प्लीज़",
+    "part_of_speech": "adverb",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words", "polite-words"],
+    "tags": ["common", "polite", "daily-use"],
+    "example_sentences": [
+      { "en": "Please sit down.", "hi": "कृपया बैठिए।", "transliteration": "kripaya baithiye.", "level": "A1" }
+    ],
+    "related_words": ["kindly"],
+    "common_collocations": ["please help", "yes please", "please come"]
+  },
+  {
+    "id": "voc_thank_you_009",
+    "english_word": "thank you",
+    "hindi_translation": "धन्यवाद",
+    "hindi_transliteration": "dhanyavaad",
+    "phonetic_ipa": "/θæŋk juː/",
+    "phonetic_simple": "THAENK yoo",
+    "hindi_pronunciation_guide": "थैंक यू",
+    "part_of_speech": "interjection",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words", "polite-words"],
+    "tags": ["common", "polite", "daily-use", "essential"],
+    "example_sentences": [
+      { "en": "Thank you for your help.", "hi": "आपकी मदद के लिए धन्यवाद।", "transliteration": "aapki madad ke liye dhanyavaad.", "level": "A1" }
+    ],
+    "related_words": ["thanks", "grateful"],
+    "common_collocations": ["thank you so much", "thank you very much"]
+  },
+  {
+    "id": "voc_sorry_010",
+    "english_word": "sorry",
+    "hindi_translation": "माफ़ कीजिए",
+    "hindi_transliteration": "maaf kijiye",
+    "phonetic_ipa": "/ˈsɒri/",
+    "phonetic_simple": "SO-ree",
+    "hindi_pronunciation_guide": "सॉरी",
+    "part_of_speech": "interjection",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words", "polite-words"],
+    "tags": ["common", "polite", "daily-use"],
+    "example_sentences": [
+      { "en": "Sorry, I am late.", "hi": "माफ़ कीजिए, मुझे देर हो गई।", "transliteration": "maaf kijiye, mujhe der ho gayi.", "level": "A1" }
+    ],
+    "related_words": ["excuse me", "pardon"],
+    "common_collocations": ["I am sorry", "sorry about that"]
+  },
+  {
+    "id": "voc_excuse_me_011",
+    "english_word": "excuse me",
+    "hindi_translation": "सुनिए / माफ़ कीजिए",
+    "hindi_transliteration": "suniye / maaf kijiye",
+    "phonetic_ipa": "/ɪkˈskjuːz miː/",
+    "phonetic_simple": "iks-KYOOZ mee",
+    "hindi_pronunciation_guide": "एक्सक्यूज़ मी",
+    "part_of_speech": "interjection",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "categories": ["basic-words", "polite-words"],
+    "tags": ["common", "polite", "daily-use"],
+    "example_sentences": [
+      { "en": "Excuse me, where is the market?", "hi": "सुनिए, बाज़ार कहाँ है?", "transliteration": "suniye, bazaar kahan hai?", "level": "A1" }
+    ],
+    "related_words": ["sorry", "pardon"],
+    "common_collocations": ["excuse me please", "excuse me sir"]
+  },
+  {
+    "id": "voc_name_012",
+    "english_word": "name",
+    "hindi_translation": "नाम",
+    "hindi_transliteration": "naam",
+    "phonetic_ipa": "/neɪm/",
+    "phonetic_simple": "NEIM",
+    "hindi_pronunciation_guide": "नेम",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words", "introductions"],
+    "tags": ["common", "daily-use", "essential"],
+    "example_sentences": [
+      { "en": "My name is Anita.", "hi": "मेरा नाम अनिता है।", "transliteration": "mera naam Anita hai.", "level": "A1" }
+    ],
+    "related_words": ["first name", "last name"],
+    "common_collocations": ["my name is", "what is your name"]
+  },
+  {
+    "id": "voc_mother_013",
+    "english_word": "mother",
+    "hindi_translation": "माँ",
+    "hindi_transliteration": "maa",
+    "phonetic_ipa": "/ˈmʌðər/",
+    "phonetic_simple": "MUH-ther",
+    "hindi_pronunciation_guide": "मदर",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["family"],
+    "tags": ["common", "daily-use", "essential"],
+    "example_sentences": [
+      { "en": "My mother cooks very well.", "hi": "मेरी माँ बहुत अच्छा खाना बनाती हैं।", "transliteration": "meri maa bahut achha khana banati hain.", "level": "A1" }
+    ],
+    "related_words": ["mom", "mum", "father"],
+    "common_collocations": ["my mother", "mother and father"]
+  },
+  {
+    "id": "voc_father_014",
+    "english_word": "father",
+    "hindi_translation": "पिता",
+    "hindi_transliteration": "pita",
+    "phonetic_ipa": "/ˈfɑːðər/",
+    "phonetic_simple": "FAA-ther",
+    "hindi_pronunciation_guide": "फ़ादर",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["family"],
+    "tags": ["common", "daily-use", "essential"],
+    "example_sentences": [
+      { "en": "My father goes to work every day.", "hi": "मेरे पिता रोज़ काम पर जाते हैं।", "transliteration": "mere pita roz kaam par jaate hain.", "level": "A1" }
+    ],
+    "related_words": ["dad", "papa", "mother"],
+    "common_collocations": ["my father", "father and mother"]
+  },
+  {
+    "id": "voc_son_015",
+    "english_word": "son",
+    "hindi_translation": "बेटा",
+    "hindi_transliteration": "beta",
+    "phonetic_ipa": "/sʌn/",
+    "phonetic_simple": "SUN",
+    "hindi_pronunciation_guide": "सन",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["family"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "He is my son.", "hi": "वह मेरा बेटा है।", "transliteration": "vah mera beta hai.", "level": "A1" }
+    ],
+    "related_words": ["daughter", "child", "boy"],
+    "common_collocations": ["my son", "son and daughter"]
+  },
+  {
+    "id": "voc_daughter_016",
+    "english_word": "daughter",
+    "hindi_translation": "बेटी",
+    "hindi_transliteration": "beti",
+    "phonetic_ipa": "/ˈdɔːtər/",
+    "phonetic_simple": "DAW-ter",
+    "hindi_pronunciation_guide": "डॉटर",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "categories": ["family"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "She is my daughter.", "hi": "वह मेरी बेटी है।", "transliteration": "vah meri beti hai.", "level": "A1" }
+    ],
+    "related_words": ["son", "child", "girl"],
+    "common_collocations": ["my daughter", "daughter and son"]
+  },
+  {
+    "id": "voc_husband_017",
+    "english_word": "husband",
+    "hindi_translation": "पति",
+    "hindi_transliteration": "pati",
+    "phonetic_ipa": "/ˈhʌzbənd/",
+    "phonetic_simple": "HUZ-bund",
+    "hindi_pronunciation_guide": "हज़बैंड",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "categories": ["family"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "My husband works in a bank.", "hi": "मेरे पति बैंक में काम करते हैं।", "transliteration": "mere pati bank mein kaam karte hain.", "level": "A1" }
+    ],
+    "related_words": ["wife", "spouse"],
+    "common_collocations": ["my husband", "husband and wife"]
+  },
+  {
+    "id": "voc_wife_018",
+    "english_word": "wife",
+    "hindi_translation": "पत्नी",
+    "hindi_transliteration": "patni",
+    "phonetic_ipa": "/waɪf/",
+    "phonetic_simple": "WAIF",
+    "hindi_pronunciation_guide": "वाइफ़",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "categories": ["family"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "My wife is a teacher.", "hi": "मेरी पत्नी अध्यापिका हैं।", "transliteration": "meri patni adhyapika hain.", "level": "A1" }
+    ],
+    "related_words": ["husband", "spouse"],
+    "common_collocations": ["my wife", "wife and husband"]
+  },
+  {
+    "id": "voc_brother_019",
+    "english_word": "brother",
+    "hindi_translation": "भाई",
+    "hindi_transliteration": "bhai",
+    "phonetic_ipa": "/ˈbrʌðər/",
+    "phonetic_simple": "BRUH-ther",
+    "hindi_pronunciation_guide": "ब्रदर",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "categories": ["family"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "My brother is very tall.", "hi": "मेरा भाई बहुत लंबा है।", "transliteration": "mera bhai bahut lamba hai.", "level": "A1" }
+    ],
+    "related_words": ["sister", "sibling"],
+    "common_collocations": ["my brother", "big brother", "little brother"]
+  },
+  {
+    "id": "voc_sister_020",
+    "english_word": "sister",
+    "hindi_translation": "बहन",
+    "hindi_transliteration": "behen",
+    "phonetic_ipa": "/ˈsɪstər/",
+    "phonetic_simple": "SIS-ter",
+    "hindi_pronunciation_guide": "सिस्टर",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "categories": ["family"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "My sister lives in Delhi.", "hi": "मेरी बहन दिल्ली में रहती है।", "transliteration": "meri behen Dilli mein rehti hai.", "level": "A1" }
+    ],
+    "related_words": ["brother", "sibling"],
+    "common_collocations": ["my sister", "big sister", "little sister"]
+  },
+  {
+    "id": "voc_one_021",
+    "english_word": "one",
+    "hindi_translation": "एक",
+    "hindi_transliteration": "ek",
+    "phonetic_ipa": "/wʌn/",
+    "phonetic_simple": "WUN",
+    "hindi_pronunciation_guide": "वन",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "I have one book.", "hi": "मेरे पास एक किताब है।", "transliteration": "mere paas ek kitaab hai.", "level": "A1" }
+    ],
+    "related_words": ["first", "single"],
+    "common_collocations": ["one more", "one time", "number one"]
+  },
+  {
+    "id": "voc_two_022",
+    "english_word": "two",
+    "hindi_translation": "दो",
+    "hindi_transliteration": "do",
+    "phonetic_ipa": "/tuː/",
+    "phonetic_simple": "TOO",
+    "hindi_pronunciation_guide": "टू",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "I have two children.", "hi": "मेरे दो बच्चे हैं।", "transliteration": "mere do bachche hain.", "level": "A1" }
+    ],
+    "related_words": ["second", "pair"],
+    "common_collocations": ["two times", "two people"]
+  },
+  {
+    "id": "voc_three_023",
+    "english_word": "three",
+    "hindi_translation": "तीन",
+    "hindi_transliteration": "teen",
+    "phonetic_ipa": "/θriː/",
+    "phonetic_simple": "THREE",
+    "hindi_pronunciation_guide": "थ्री",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "There are three chairs.", "hi": "तीन कुर्सियाँ हैं।", "transliteration": "teen kursiyaan hain.", "level": "A1" }
+    ],
+    "related_words": ["third"],
+    "common_collocations": ["three times", "three days"]
+  },
+  {
+    "id": "voc_four_024",
+    "english_word": "four",
+    "hindi_translation": "चार",
+    "hindi_transliteration": "chaar",
+    "phonetic_ipa": "/fɔːr/",
+    "phonetic_simple": "FOR",
+    "hindi_pronunciation_guide": "फ़ोर",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "There are four people in my family.", "hi": "मेरे परिवार में चार लोग हैं।", "transliteration": "mere parivaar mein chaar log hain.", "level": "A1" }
+    ],
+    "related_words": ["fourth"],
+    "common_collocations": ["four people", "four days"]
+  },
+  {
+    "id": "voc_five_025",
+    "english_word": "five",
+    "hindi_translation": "पाँच",
+    "hindi_transliteration": "paanch",
+    "phonetic_ipa": "/faɪv/",
+    "phonetic_simple": "FAIV",
+    "hindi_pronunciation_guide": "फ़ाइव",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "I have five fingers on one hand.", "hi": "मेरे एक हाथ में पाँच उंगलियाँ हैं।", "transliteration": "mere ek haath mein paanch ungliyan hain.", "level": "A1" }
+    ],
+    "related_words": ["fifth"],
+    "common_collocations": ["five minutes", "five times"]
+  },
+  {
+    "id": "voc_six_026",
+    "english_word": "six",
+    "hindi_translation": "छह",
+    "hindi_transliteration": "chhah",
+    "phonetic_ipa": "/sɪks/",
+    "phonetic_simple": "SIKS",
+    "hindi_pronunciation_guide": "सिक्स",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "There are six days of school.", "hi": "स्कूल के छह दिन होते हैं।", "transliteration": "school ke chhah din hote hain.", "level": "A1" }
+    ],
+    "related_words": ["sixth"],
+    "common_collocations": ["six o'clock", "six months"]
+  },
+  {
+    "id": "voc_seven_027",
+    "english_word": "seven",
+    "hindi_translation": "सात",
+    "hindi_transliteration": "saat",
+    "phonetic_ipa": "/ˈsɛvən/",
+    "phonetic_simple": "SEH-vun",
+    "hindi_pronunciation_guide": "सेवन",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "There are seven days in a week.", "hi": "एक हफ़्ते में सात दिन होते हैं।", "transliteration": "ek hafte mein saat din hote hain.", "level": "A1" }
+    ],
+    "related_words": ["seventh"],
+    "common_collocations": ["seven days", "seven o'clock"]
+  },
+  {
+    "id": "voc_eight_028",
+    "english_word": "eight",
+    "hindi_translation": "आठ",
+    "hindi_transliteration": "aath",
+    "phonetic_ipa": "/eɪt/",
+    "phonetic_simple": "EIT",
+    "hindi_pronunciation_guide": "एट",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "I wake up at eight o'clock.", "hi": "मैं आठ बजे उठता हूँ।", "transliteration": "main aath baje uthta hoon.", "level": "A1" }
+    ],
+    "related_words": ["eighth"],
+    "common_collocations": ["eight o'clock", "eight hours"]
+  },
+  {
+    "id": "voc_nine_029",
+    "english_word": "nine",
+    "hindi_translation": "नौ",
+    "hindi_transliteration": "nau",
+    "phonetic_ipa": "/naɪn/",
+    "phonetic_simple": "NAIN",
+    "hindi_pronunciation_guide": "नाइन",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "School starts at nine.", "hi": "स्कूल नौ बजे शुरू होता है।", "transliteration": "school nau baje shuru hota hai.", "level": "A1" }
+    ],
+    "related_words": ["ninth"],
+    "common_collocations": ["nine o'clock", "nine months"]
+  },
+  {
+    "id": "voc_ten_030",
+    "english_word": "ten",
+    "hindi_translation": "दस",
+    "hindi_transliteration": "das",
+    "phonetic_ipa": "/tɛn/",
+    "phonetic_simple": "TEN",
+    "hindi_pronunciation_guide": "टेन",
+    "part_of_speech": "number",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["numbers"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "I have ten rupees.", "hi": "मेरे पास दस रुपये हैं।", "transliteration": "mere paas das rupaye hain.", "level": "A1" }
+    ],
+    "related_words": ["tenth"],
+    "common_collocations": ["ten minutes", "ten rupees", "ten times"]
+  },
+  {
+    "id": "voc_red_031",
+    "english_word": "red",
+    "hindi_translation": "लाल",
+    "hindi_transliteration": "laal",
+    "phonetic_ipa": "/rɛd/",
+    "phonetic_simple": "RED",
+    "hindi_pronunciation_guide": "रेड",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["colors"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The apple is red.", "hi": "सेब लाल है।", "transliteration": "seb laal hai.", "level": "A1" }
+    ],
+    "related_words": ["pink", "orange"],
+    "common_collocations": ["red color", "red light"]
+  },
+  {
+    "id": "voc_blue_032",
+    "english_word": "blue",
+    "hindi_translation": "नीला",
+    "hindi_transliteration": "neela",
+    "phonetic_ipa": "/bluː/",
+    "phonetic_simple": "BLOO",
+    "hindi_pronunciation_guide": "ब्लू",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["colors"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The sky is blue.", "hi": "आसमान नीला है।", "transliteration": "aasman neela hai.", "level": "A1" }
+    ],
+    "related_words": ["light blue", "dark blue"],
+    "common_collocations": ["blue sky", "blue color"]
+  },
+  {
+    "id": "voc_green_033",
+    "english_word": "green",
+    "hindi_translation": "हरा",
+    "hindi_transliteration": "hara",
+    "phonetic_ipa": "/ɡriːn/",
+    "phonetic_simple": "GREEN",
+    "hindi_pronunciation_guide": "ग्रीन",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["colors"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The grass is green.", "hi": "घास हरी है।", "transliteration": "ghaas hari hai.", "level": "A1" }
+    ],
+    "related_words": ["light green", "dark green"],
+    "common_collocations": ["green light", "green vegetables"]
+  },
+  {
+    "id": "voc_yellow_034",
+    "english_word": "yellow",
+    "hindi_translation": "पीला",
+    "hindi_transliteration": "peela",
+    "phonetic_ipa": "/ˈjɛloʊ/",
+    "phonetic_simple": "YEH-low",
+    "hindi_pronunciation_guide": "येलो",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["colors"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The sunflower is yellow.", "hi": "सूरजमुखी पीला होता है।", "transliteration": "surajmukhi peela hota hai.", "level": "A1" }
+    ],
+    "related_words": ["gold", "orange"],
+    "common_collocations": ["yellow color", "yellow light"]
+  },
+  {
+    "id": "voc_white_035",
+    "english_word": "white",
+    "hindi_translation": "सफ़ेद",
+    "hindi_transliteration": "safed",
+    "phonetic_ipa": "/waɪt/",
+    "phonetic_simple": "WAIT",
+    "hindi_pronunciation_guide": "वाइट",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["colors"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "Milk is white.", "hi": "दूध सफ़ेद होता है।", "transliteration": "doodh safed hota hai.", "level": "A1" }
+    ],
+    "related_words": ["cream", "pale"],
+    "common_collocations": ["white color", "white shirt"]
+  },
+  {
+    "id": "voc_black_036",
+    "english_word": "black",
+    "hindi_translation": "काला",
+    "hindi_transliteration": "kaala",
+    "phonetic_ipa": "/blæk/",
+    "phonetic_simple": "BLAEK",
+    "hindi_pronunciation_guide": "ब्लैक",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["colors"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "My hair is black.", "hi": "मेरे बाल काले हैं।", "transliteration": "mere baal kaale hain.", "level": "A1" }
+    ],
+    "related_words": ["dark"],
+    "common_collocations": ["black color", "black tea"]
+  },
+  {
+    "id": "voc_water_037",
+    "english_word": "water",
+    "hindi_translation": "पानी",
+    "hindi_transliteration": "paani",
+    "phonetic_ipa": "/ˈwɔːtər/",
+    "phonetic_simple": "WAW-ter",
+    "hindi_pronunciation_guide": "वॉटर",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-nouns", "food-drink"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "Can I have some water?", "hi": "क्या मुझे थोड़ा पानी मिल सकता है?", "transliteration": "kya mujhe thoda paani mil sakta hai?", "level": "A1" }
+    ],
+    "related_words": ["drink", "juice", "milk"],
+    "common_collocations": ["drinking water", "glass of water", "cold water"]
+  },
+  {
+    "id": "voc_food_038",
+    "english_word": "food",
+    "hindi_translation": "खाना",
+    "hindi_transliteration": "khana",
+    "phonetic_ipa": "/fuːd/",
+    "phonetic_simple": "FOOD",
+    "hindi_pronunciation_guide": "फ़ूड",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-nouns", "food-drink"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "The food is very tasty.", "hi": "खाना बहुत स्वादिष्ट है।", "transliteration": "khana bahut swadisht hai.", "level": "A1" }
+    ],
+    "related_words": ["meal", "breakfast", "lunch", "dinner"],
+    "common_collocations": ["good food", "Indian food", "food and water"]
+  },
+  {
+    "id": "voc_house_039",
+    "english_word": "house",
+    "hindi_translation": "घर",
+    "hindi_transliteration": "ghar",
+    "phonetic_ipa": "/haʊs/",
+    "phonetic_simple": "HAUS",
+    "hindi_pronunciation_guide": "हाउस",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-nouns", "places"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "This is my house.", "hi": "यह मेरा घर है।", "transliteration": "yeh mera ghar hai.", "level": "A1" }
+    ],
+    "related_words": ["home", "room", "building"],
+    "common_collocations": ["my house", "big house", "go to the house"]
+  },
+  {
+    "id": "voc_school_040",
+    "english_word": "school",
+    "hindi_translation": "स्कूल / विद्यालय",
+    "hindi_transliteration": "school / vidyalaya",
+    "phonetic_ipa": "/skuːl/",
+    "phonetic_simple": "SKOOL",
+    "hindi_pronunciation_guide": "स्कूल",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-nouns", "places"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "My children go to school.", "hi": "मेरे बच्चे स्कूल जाते हैं।", "transliteration": "mere bachche school jaate hain.", "level": "A1" }
+    ],
+    "related_words": ["teacher", "student", "class"],
+    "common_collocations": ["go to school", "school bus", "at school"]
+  },
+  {
+    "id": "voc_book_041",
+    "english_word": "book",
+    "hindi_translation": "किताब",
+    "hindi_transliteration": "kitaab",
+    "phonetic_ipa": "/bʊk/",
+    "phonetic_simple": "BUK",
+    "hindi_pronunciation_guide": "बुक",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-nouns"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "This is a good book.", "hi": "यह एक अच्छी किताब है।", "transliteration": "yeh ek achhi kitaab hai.", "level": "A1" }
+    ],
+    "related_words": ["notebook", "read", "page"],
+    "common_collocations": ["read a book", "good book", "my book"]
+  },
+  {
+    "id": "voc_friend_042",
+    "english_word": "friend",
+    "hindi_translation": "दोस्त",
+    "hindi_transliteration": "dost",
+    "phonetic_ipa": "/frɛnd/",
+    "phonetic_simple": "FREND",
+    "hindi_pronunciation_guide": "फ़्रेंड",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "categories": ["basic-nouns", "people"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "She is my best friend.", "hi": "वह मेरी सबसे अच्छी दोस्त है।", "transliteration": "vah meri sabse achhi dost hai.", "level": "A1" }
+    ],
+    "related_words": ["friendship", "best friend"],
+    "common_collocations": ["my friend", "good friend", "best friend"]
+  },
+  {
+    "id": "voc_boy_043",
+    "english_word": "boy",
+    "hindi_translation": "लड़का",
+    "hindi_transliteration": "ladka",
+    "phonetic_ipa": "/bɔɪ/",
+    "phonetic_simple": "BOI",
+    "hindi_pronunciation_guide": "बॉय",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-nouns", "people"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The boy is playing.", "hi": "लड़का खेल रहा है।", "transliteration": "ladka khel raha hai.", "level": "A1" }
+    ],
+    "related_words": ["girl", "child", "man"],
+    "common_collocations": ["little boy", "good boy"]
+  },
+  {
+    "id": "voc_girl_044",
+    "english_word": "girl",
+    "hindi_translation": "लड़की",
+    "hindi_transliteration": "ladki",
+    "phonetic_ipa": "/ɡɜːrl/",
+    "phonetic_simple": "GURL",
+    "hindi_pronunciation_guide": "गर्ल",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-nouns", "people"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The girl is reading a book.", "hi": "लड़की किताब पढ़ रही है।", "transliteration": "ladki kitaab padh rahi hai.", "level": "A1" }
+    ],
+    "related_words": ["boy", "child", "woman"],
+    "common_collocations": ["little girl", "good girl"]
+  },
+  {
+    "id": "voc_man_045",
+    "english_word": "man",
+    "hindi_translation": "आदमी",
+    "hindi_transliteration": "aadmi",
+    "phonetic_ipa": "/mæn/",
+    "phonetic_simple": "MAEN",
+    "hindi_pronunciation_guide": "मैन",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-nouns", "people"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The man is walking.", "hi": "आदमी चल रहा है।", "transliteration": "aadmi chal raha hai.", "level": "A1" }
+    ],
+    "related_words": ["woman", "boy", "person"],
+    "common_collocations": ["old man", "young man"]
+  },
+  {
+    "id": "voc_woman_046",
+    "english_word": "woman",
+    "hindi_translation": "औरत / महिला",
+    "hindi_transliteration": "aurat / mahila",
+    "phonetic_ipa": "/ˈwʊmən/",
+    "phonetic_simple": "WUH-mun",
+    "hindi_pronunciation_guide": "वुमन",
+    "part_of_speech": "noun",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "categories": ["basic-nouns", "people"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The woman is a doctor.", "hi": "वह महिला डॉक्टर है।", "transliteration": "vah mahila doctor hai.", "level": "A1" }
+    ],
+    "related_words": ["man", "girl", "lady"],
+    "common_collocations": ["young woman", "old woman"]
+  },
+  {
+    "id": "voc_good_047",
+    "english_word": "good",
+    "hindi_translation": "अच्छा",
+    "hindi_transliteration": "achha",
+    "phonetic_ipa": "/ɡʊd/",
+    "phonetic_simple": "GUD",
+    "hindi_pronunciation_guide": "गुड",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words"],
+    "tags": ["common", "essential", "daily-use"],
+    "example_sentences": [
+      { "en": "This is very good.", "hi": "यह बहुत अच्छा है।", "transliteration": "yeh bahut achha hai.", "level": "A1" }
+    ],
+    "related_words": ["bad", "great", "nice"],
+    "common_collocations": ["very good", "good morning", "good job"]
+  },
+  {
+    "id": "voc_big_048",
+    "english_word": "big",
+    "hindi_translation": "बड़ा",
+    "hindi_transliteration": "bada",
+    "phonetic_ipa": "/bɪɡ/",
+    "phonetic_simple": "BIG",
+    "hindi_pronunciation_guide": "बिग",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "This is a big house.", "hi": "यह एक बड़ा घर है।", "transliteration": "yeh ek bada ghar hai.", "level": "A1" }
+    ],
+    "related_words": ["small", "large", "huge"],
+    "common_collocations": ["big house", "very big"]
+  },
+  {
+    "id": "voc_small_049",
+    "english_word": "small",
+    "hindi_translation": "छोटा",
+    "hindi_transliteration": "chhota",
+    "phonetic_ipa": "/smɔːl/",
+    "phonetic_simple": "SMAWL",
+    "hindi_pronunciation_guide": "स्मॉल",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "The cat is small.", "hi": "बिल्ली छोटी है।", "transliteration": "billi chhoti hai.", "level": "A1" }
+    ],
+    "related_words": ["big", "little", "tiny"],
+    "common_collocations": ["very small", "small room"]
+  },
+  {
+    "id": "voc_happy_050",
+    "english_word": "happy",
+    "hindi_translation": "खुश",
+    "hindi_transliteration": "khush",
+    "phonetic_ipa": "/ˈhæpi/",
+    "phonetic_simple": "HAE-pee",
+    "hindi_pronunciation_guide": "हैप्पी",
+    "part_of_speech": "adjective",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "categories": ["basic-words", "feelings"],
+    "tags": ["common", "daily-use"],
+    "example_sentences": [
+      { "en": "I am very happy today.", "hi": "मैं आज बहुत खुश हूँ।", "transliteration": "main aaj bahut khush hoon.", "level": "A1" }
+    ],
+    "related_words": ["sad", "glad", "joyful"],
+    "common_collocations": ["very happy", "happy birthday", "I am happy"]
+  }
+]

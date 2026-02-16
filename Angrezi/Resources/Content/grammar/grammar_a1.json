@@ -1,0 +1,379 @@
+[
+  {
+    "id": "gram_a1_pronouns_01",
+    "title_en": "Personal Pronouns",
+    "title_hi": "व्यक्तिवाचक सर्वनाम",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "category": "pronouns",
+    "description_en": "Personal pronouns replace nouns to refer to people and things. In English, the pronoun changes based on person (first, second, third) and number (singular, plural).",
+    "description_hi": "व्यक्तिवाचक सर्वनाम संज्ञा की जगह लेते हैं। अंग्रेज़ी में सर्वनाम व्यक्ति (प्रथम, द्वितीय, तृतीय) और वचन (एकवचन, बहुवचन) के अनुसार बदलता है।",
+    "hindi_comparison": "Hindi also has personal pronouns like मैं (I), तू/तुम/आप (you), वह (he/she/it), हम (we), वे (they). A key difference: Hindi has three levels of 'you' — तू (informal), तुम (familiar), आप (formal/respectful). English has only one: 'you'.",
+    "rules": [
+      {
+        "rule_en": "'I' is used when talking about yourself. It is always capitalized.",
+        "rule_hi": "'I' का उपयोग अपने बारे में बात करते समय होता है। इसे हमेशा बड़े अक्षर (capital) में लिखते हैं।",
+        "examples": [
+          { "en": "I am a student.", "hi": "मैं एक विद्यार्थी हूँ।", "transliteration": "main ek vidyarthi hoon." },
+          { "en": "I like tea.", "hi": "मुझे चाय पसंद है।", "transliteration": "mujhe chai pasand hai." }
+        ]
+      },
+      {
+        "rule_en": "'You' is used when talking to one or more persons. It is the same for singular and plural.",
+        "rule_hi": "'You' का उपयोग एक या एक से अधिक लोगों से बात करते समय होता है। एकवचन और बहुवचन दोनों में एक ही है।",
+        "examples": [
+          { "en": "You are my friend.", "hi": "तुम मेरे दोस्त हो।", "transliteration": "tum mere dost ho." },
+          { "en": "You are all welcome.", "hi": "आप सभी का स्वागत है।", "transliteration": "aap sabhi ka swaagat hai." }
+        ]
+      },
+      {
+        "rule_en": "'He' is for a male person, 'She' is for a female person, and 'It' is for things and animals.",
+        "rule_hi": "'He' पुरुष के लिए, 'She' महिला के लिए, और 'It' वस्तुओं और जानवरों के लिए होता है।",
+        "examples": [
+          { "en": "He is my father.", "hi": "वह मेरे पिता हैं।", "transliteration": "vah mere pita hain." },
+          { "en": "She is my mother.", "hi": "वह मेरी माँ हैं।", "transliteration": "vah meri maa hain." },
+          { "en": "It is a book.", "hi": "यह एक किताब है।", "transliteration": "yeh ek kitaab hai." }
+        ]
+      },
+      {
+        "rule_en": "'We' includes yourself and others. 'They' refers to other people or things.",
+        "rule_hi": "'We' में आप और अन्य लोग शामिल हैं। 'They' दूसरे लोगों या वस्तुओं के लिए है।",
+        "examples": [
+          { "en": "We are a family.", "hi": "हम एक परिवार हैं।", "transliteration": "hum ek parivaar hain." },
+          { "en": "They are my friends.", "hi": "वे मेरे दोस्त हैं।", "transliteration": "ve mere dost hain." }
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake_en": "Writing 'i' in lowercase instead of 'I'.",
+        "mistake_hi": "'I' को छोटे अक्षर 'i' में लिखना।",
+        "incorrect": "i am happy.",
+        "correct": "I am happy.",
+        "explanation_en": "In English, 'I' is always written with a capital letter, even in the middle of a sentence.",
+        "explanation_hi": "अंग्रेज़ी में 'I' हमेशा बड़े अक्षर में लिखा जाता है, भले ही वह वाक्य के बीच में हो।"
+      },
+      {
+        "mistake_en": "Using 'he' for females or 'she' for males.",
+        "mistake_hi": "महिला के लिए 'he' या पुरुष के लिए 'she' का उपयोग करना।",
+        "incorrect": "My mother is kind. He cooks well.",
+        "correct": "My mother is kind. She cooks well.",
+        "explanation_en": "Unlike Hindi where 'वह' works for both genders, English uses 'he' for males and 'she' for females.",
+        "explanation_hi": "हिंदी में 'वह' दोनों लिंगों के लिए काम करता है, लेकिन अंग्रेज़ी में पुरुष के लिए 'he' और महिला के लिए 'she' होता है।"
+      }
+    ],
+    "summary_table": {
+      "headers": ["English", "Hindi", "Example"],
+      "rows": [
+        ["I", "मैं", "I am Priya."],
+        ["You", "तुम / आप", "You are kind."],
+        ["He", "वह (पुरुष)", "He is tall."],
+        ["She", "वह (महिला)", "She is a teacher."],
+        ["It", "यह (वस्तु)", "It is a cat."],
+        ["We", "हम", "We are friends."],
+        ["They", "वे", "They are playing."]
+      ]
+    }
+  },
+  {
+    "id": "gram_a1_to_be_02",
+    "title_en": "The Verb 'To Be' (am, is, are)",
+    "title_hi": "'To Be' क्रिया (am, is, are)",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "category": "verbs",
+    "description_en": "The verb 'to be' is one of the most important verbs in English. It has three present tense forms: 'am', 'is', and 'are'. Which form you use depends on the subject (pronoun).",
+    "description_hi": "'To be' अंग्रेज़ी की सबसे महत्वपूर्ण क्रिया है। इसके वर्तमान काल में तीन रूप हैं: 'am', 'is', 'are'। कौन सा रूप उपयोग करना है यह कर्ता (सर्वनाम) पर निर्भर करता है।",
+    "hindi_comparison": "In Hindi, the equivalent is 'होना' which becomes हूँ (I am), है (he/she/it is), हो (you are - informal), हैं (you are - formal, they are, we are). The pattern is similar — the verb changes with the subject — but the forms are different.",
+    "rules": [
+      {
+        "rule_en": "Use 'am' only with 'I'.",
+        "rule_hi": "'am' केवल 'I' के साथ उपयोग करें।",
+        "examples": [
+          { "en": "I am happy.", "hi": "मैं खुश हूँ।", "transliteration": "main khush hoon." },
+          { "en": "I am a teacher.", "hi": "मैं एक अध्यापक/अध्यापिका हूँ।", "transliteration": "main ek adhyapak/adhyapika hoon." }
+        ]
+      },
+      {
+        "rule_en": "Use 'is' with 'He', 'She', and 'It' (third person singular).",
+        "rule_hi": "'is' का उपयोग 'He', 'She', और 'It' (एकवचन तृतीय पुरुष) के साथ करें।",
+        "examples": [
+          { "en": "He is my brother.", "hi": "वह मेरा भाई है।", "transliteration": "vah mera bhai hai." },
+          { "en": "She is a doctor.", "hi": "वह एक डॉक्टर है।", "transliteration": "vah ek doctor hai." },
+          { "en": "It is a red car.", "hi": "यह एक लाल गाड़ी है।", "transliteration": "yeh ek laal gaadi hai." }
+        ]
+      },
+      {
+        "rule_en": "Use 'are' with 'You', 'We', and 'They' (plural or second person).",
+        "rule_hi": "'are' का उपयोग 'You', 'We', और 'They' (बहुवचन या द्वितीय पुरुष) के साथ करें।",
+        "examples": [
+          { "en": "You are very kind.", "hi": "आप बहुत दयालु हैं।", "transliteration": "aap bahut dayalu hain." },
+          { "en": "We are students.", "hi": "हम विद्यार्थी हैं।", "transliteration": "hum vidyarthi hain." },
+          { "en": "They are my neighbours.", "hi": "वे मेरे पड़ोसी हैं।", "transliteration": "ve mere padosi hain." }
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake_en": "Using 'is' with 'I' instead of 'am'.",
+        "mistake_hi": "'I' के साथ 'am' की जगह 'is' का उपयोग करना।",
+        "incorrect": "I is a student.",
+        "correct": "I am a student.",
+        "explanation_en": "'I' always takes 'am'. Think of it as a fixed pair: I + am.",
+        "explanation_hi": "'I' के साथ हमेशा 'am' आता है। इसे एक जोड़ी याद रखें: I + am।"
+      },
+      {
+        "mistake_en": "Using 'am' or 'is' with 'They'.",
+        "mistake_hi": "'They' के साथ 'am' या 'is' का उपयोग करना।",
+        "incorrect": "They is my friends.",
+        "correct": "They are my friends.",
+        "explanation_en": "'They' is plural and always takes 'are'.",
+        "explanation_hi": "'They' बहुवचन है और इसके साथ हमेशा 'are' आता है।"
+      },
+      {
+        "mistake_en": "Forgetting the verb 'to be' entirely (common for Hindi speakers).",
+        "mistake_hi": "'To be' क्रिया को पूरी तरह भूल जाना (हिंदी बोलने वालों में आम गलती)।",
+        "incorrect": "She happy.",
+        "correct": "She is happy.",
+        "explanation_en": "In Hindi, you might say 'वह खुश' and the verb is understood. In English, you must include 'is/am/are'.",
+        "explanation_hi": "हिंदी में 'वह खुश' कह सकते हैं लेकिन अंग्रेज़ी में 'is/am/are' ज़रूरी है।"
+      }
+    ],
+    "summary_table": {
+      "headers": ["Subject", "Verb", "Example"],
+      "rows": [
+        ["I", "am", "I am fine."],
+        ["He / She / It", "is", "She is kind."],
+        ["You / We / They", "are", "We are happy."]
+      ]
+    }
+  },
+  {
+    "id": "gram_a1_articles_03",
+    "title_en": "Articles: A, An, The",
+    "title_hi": "उपपद: A, An, The",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "category": "articles",
+    "description_en": "Articles are small but important words that come before nouns. 'A' and 'An' are indefinite articles (used for general things). 'The' is the definite article (used for specific things).",
+    "description_hi": "उपपद (Articles) छोटे लेकिन महत्वपूर्ण शब्द हैं जो संज्ञा से पहले आते हैं। 'A' और 'An' अनिश्चित उपपद हैं (सामान्य चीज़ों के लिए)। 'The' निश्चित उपपद है (विशिष्ट चीज़ों के लिए)।",
+    "hindi_comparison": "Hindi does not have articles like English. In Hindi, 'एक' (ek) can sometimes work like 'a/an', and context determines specificity. For example, 'एक लड़का' (a boy) vs 'वह लड़का' (that boy / the boy). This is why articles feel extra difficult for Hindi speakers — you are learning something that does not exist in Hindi!",
+    "rules": [
+      {
+        "rule_en": "Use 'A' before words that start with a consonant sound.",
+        "rule_hi": "'A' उन शब्दों से पहले लगाएं जो व्यंजन ध्वनि से शुरू होते हैं।",
+        "examples": [
+          { "en": "I have a book.", "hi": "मेरे पास एक किताब है।", "transliteration": "mere paas ek kitaab hai." },
+          { "en": "She is a teacher.", "hi": "वह एक अध्यापिका है।", "transliteration": "vah ek adhyapika hai." },
+          { "en": "This is a red pen.", "hi": "यह एक लाल कलम है।", "transliteration": "yeh ek laal kalam hai." }
+        ]
+      },
+      {
+        "rule_en": "Use 'An' before words that start with a vowel sound (a, e, i, o, u sounds).",
+        "rule_hi": "'An' उन शब्दों से पहले लगाएं जो स्वर ध्वनि (a, e, i, o, u ध्वनि) से शुरू होते हैं।",
+        "examples": [
+          { "en": "She is an artist.", "hi": "वह एक कलाकार है।", "transliteration": "vah ek kalakaar hai." },
+          { "en": "I eat an apple.", "hi": "मैं एक सेब खाता/खाती हूँ।", "transliteration": "main ek seb khata/khati hoon." },
+          { "en": "He is an honest man.", "hi": "वह एक ईमानदार आदमी है।", "transliteration": "vah ek imaandaar aadmi hai." }
+        ]
+      },
+      {
+        "rule_en": "Use 'The' when both the speaker and listener know exactly which thing is being talked about.",
+        "rule_hi": "'The' तब लगाएं जब बोलने वाले और सुनने वाले दोनों को पता हो कि किस चीज़ की बात हो रही है।",
+        "examples": [
+          { "en": "The sun is bright.", "hi": "सूरज चमकीला है।", "transliteration": "suraj chamkeela hai." },
+          { "en": "Please close the door.", "hi": "कृपया दरवाज़ा बंद कीजिए।", "transliteration": "kripaya darwaza band kijiye." },
+          { "en": "The book on the table is mine.", "hi": "मेज़ पर जो किताब है वह मेरी है।", "transliteration": "mez par jo kitaab hai vah meri hai." }
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake_en": "Using 'a' before vowel sounds.",
+        "mistake_hi": "स्वर ध्वनि से पहले 'a' का उपयोग करना।",
+        "incorrect": "She is a engineer.",
+        "correct": "She is an engineer.",
+        "explanation_en": "'Engineer' starts with a vowel sound ('e'), so use 'an'.",
+        "explanation_hi": "'Engineer' स्वर ध्वनि ('e') से शुरू होता है, इसलिए 'an' लगाएं।"
+      },
+      {
+        "mistake_en": "Skipping the article entirely (very common for Hindi speakers).",
+        "mistake_hi": "उपपद को पूरी तरह छोड़ देना (हिंदी बोलने वालों में बहुत आम)।",
+        "incorrect": "I have cat.",
+        "correct": "I have a cat.",
+        "explanation_en": "Hindi does not use articles, so Hindi speakers often forget them. In English, singular countable nouns almost always need an article.",
+        "explanation_hi": "हिंदी में उपपद नहीं होते, इसलिए हिंदी बोलने वाले अक्सर भूल जाते हैं। अंग्रेज़ी में एकवचन गणनीय संज्ञा के साथ लगभग हमेशा उपपद लगता है।"
+      },
+      {
+        "mistake_en": "Confusing 'a/an' with 'the'.",
+        "mistake_hi": "'a/an' और 'the' में भ्रम होना।",
+        "incorrect": "I saw the dog yesterday. A dog was very big. (when talking about the same dog)",
+        "correct": "I saw a dog yesterday. The dog was very big.",
+        "explanation_en": "Use 'a/an' when mentioning something for the first time. Use 'the' when referring to it again.",
+        "explanation_hi": "पहली बार किसी चीज़ का ज़िक्र करते समय 'a/an' लगाएं। दोबारा उसका ज़िक्र करते समय 'the' लगाएं।"
+      }
+    ],
+    "summary_table": {
+      "headers": ["Article", "Usage", "Example"],
+      "rows": [
+        ["A", "Before consonant sounds (general)", "a book, a dog, a teacher"],
+        ["An", "Before vowel sounds (general)", "an apple, an egg, an umbrella"],
+        ["The", "Specific / known things", "the sun, the door, the book you gave me"]
+      ]
+    }
+  },
+  {
+    "id": "gram_a1_demonstratives_04",
+    "title_en": "Demonstratives: This, That, These, Those",
+    "title_hi": "संकेतवाचक: This, That, These, Those",
+    "cefr_level": "A1",
+    "difficulty": 2,
+    "category": "demonstratives",
+    "description_en": "Demonstratives are words used to point to specific things. 'This' and 'These' point to things that are near. 'That' and 'Those' point to things that are far away.",
+    "description_hi": "संकेतवाचक शब्द किसी विशिष्ट चीज़ की ओर इशारा करते हैं। 'This' और 'These' पास की चीज़ों के लिए हैं। 'That' और 'Those' दूर की चीज़ों के लिए हैं।",
+    "hindi_comparison": "Hindi uses 'यह' (yeh) for 'this/these' (near) and 'वह' (vah) for 'that/those' (far). The big difference: English distinguishes singular and plural — 'this' (one near) vs 'these' (many near), 'that' (one far) vs 'those' (many far). Hindi uses the same word for both singular and plural.",
+    "rules": [
+      {
+        "rule_en": "'This' is used for one thing that is near you.",
+        "rule_hi": "'This' का उपयोग आपके पास की एक चीज़ के लिए होता है।",
+        "examples": [
+          { "en": "This is my book.", "hi": "यह मेरी किताब है।", "transliteration": "yeh meri kitaab hai." },
+          { "en": "This chair is comfortable.", "hi": "यह कुर्सी आरामदायक है।", "transliteration": "yeh kursi aaramdaayak hai." }
+        ]
+      },
+      {
+        "rule_en": "'That' is used for one thing that is far from you.",
+        "rule_hi": "'That' का उपयोग आपसे दूर की एक चीज़ के लिए होता है।",
+        "examples": [
+          { "en": "That is a big tree.", "hi": "वह एक बड़ा पेड़ है।", "transliteration": "vah ek bada ped hai." },
+          { "en": "That house is beautiful.", "hi": "वह घर सुंदर है।", "transliteration": "vah ghar sundar hai." }
+        ]
+      },
+      {
+        "rule_en": "'These' is used for more than one thing that is near you.",
+        "rule_hi": "'These' का उपयोग आपके पास की एक से अधिक चीज़ों के लिए होता है।",
+        "examples": [
+          { "en": "These are my children.", "hi": "ये मेरे बच्चे हैं।", "transliteration": "ye mere bachche hain." },
+          { "en": "These flowers are beautiful.", "hi": "ये फूल सुंदर हैं।", "transliteration": "ye phool sundar hain." }
+        ]
+      },
+      {
+        "rule_en": "'Those' is used for more than one thing that is far from you.",
+        "rule_hi": "'Those' का उपयोग आपसे दूर की एक से अधिक चीज़ों के लिए होता है।",
+        "examples": [
+          { "en": "Those birds are flying.", "hi": "वे पक्षी उड़ रहे हैं।", "transliteration": "ve pakshi ud rahe hain." },
+          { "en": "Those mountains are very high.", "hi": "वे पहाड़ बहुत ऊँचे हैं।", "transliteration": "ve pahad bahut oonche hain." }
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake_en": "Using 'this' with plural nouns.",
+        "mistake_hi": "बहुवचन संज्ञा के साथ 'this' का उपयोग करना।",
+        "incorrect": "This are my books.",
+        "correct": "These are my books.",
+        "explanation_en": "'This' is singular. For plural, use 'these' (near) or 'those' (far).",
+        "explanation_hi": "'This' एकवचन है। बहुवचन के लिए 'these' (पास) या 'those' (दूर) का उपयोग करें।"
+      },
+      {
+        "mistake_en": "Mixing up 'this/these' (near) and 'that/those' (far).",
+        "mistake_hi": "'this/these' (पास) और 'that/those' (दूर) में भ्रम होना।",
+        "incorrect": "(Pointing to something far away) This building is tall.",
+        "correct": "(Pointing to something far away) That building is tall.",
+        "explanation_en": "Use 'this/these' for things you can touch or that are close. Use 'that/those' for things that are further away.",
+        "explanation_hi": "जो चीज़ छू सकते हैं या पास है उसके लिए 'this/these'। जो दूर है उसके लिए 'that/those'।"
+      }
+    ],
+    "summary_table": {
+      "headers": ["", "Near (पास)", "Far (दूर)"],
+      "rows": [
+        ["Singular (एकवचन)", "this (यह)", "that (वह)"],
+        ["Plural (बहुवचन)", "these (ये)", "those (वे)"]
+      ]
+    }
+  },
+  {
+    "id": "gram_a1_greetings_structure_05",
+    "title_en": "Simple Greetings Structure",
+    "title_hi": "सरल अभिवादन की संरचना",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "category": "greetings",
+    "description_en": "English greetings follow common patterns. Learning these fixed patterns will help you start and end conversations confidently.",
+    "description_hi": "अंग्रेज़ी अभिवादन कुछ सामान्य ढांचों का पालन करते हैं। ये निश्चित ढांचे सीखने से आप आत्मविश्वास से बातचीत शुरू और खत्म कर पाएंगे।",
+    "hindi_comparison": "In Hindi, greetings are often simpler: 'नमस्ते' works for most situations (hello, goodbye, formal or informal). English uses different greetings for different times of day and situations. Also, Hindi speakers often greet elders by touching feet (पैर छूना), which has no English verbal equivalent — the closest is 'Good morning, Sir/Ma'am'.",
+    "rules": [
+      {
+        "rule_en": "Use time-based greetings: 'Good morning' (before noon), 'Good afternoon' (noon to evening), 'Good evening' (evening), 'Good night' (before sleeping or late goodbye).",
+        "rule_hi": "समय के अनुसार अभिवादन करें: 'Good morning' (दोपहर से पहले), 'Good afternoon' (दोपहर से शाम), 'Good evening' (शाम), 'Good night' (सोने से पहले या देर रात अलविदा)।",
+        "examples": [
+          { "en": "Good morning! How are you?", "hi": "सुप्रभात! आप कैसे हैं?", "transliteration": "suprabhat! aap kaise hain?" },
+          { "en": "Good evening, uncle.", "hi": "नमस्ते अंकल। (शाम का अभिवादन)", "transliteration": "namaste uncle. (shaam ka abhivaadan)" }
+        ]
+      },
+      {
+        "rule_en": "The pattern for introductions is: 'My name is [name]' or 'I am [name]'. To ask: 'What is your name?'",
+        "rule_hi": "परिचय का ढांचा है: 'My name is [नाम]' या 'I am [नाम]'। पूछने के लिए: 'What is your name?'",
+        "examples": [
+          { "en": "Hello! My name is Seema. What is your name?", "hi": "नमस्ते! मेरा नाम सीमा है। आपका नाम क्या है?", "transliteration": "namaste! mera naam Seema hai. aapka naam kya hai?" },
+          { "en": "I am Ravi. Nice to meet you.", "hi": "मैं रवि हूँ। आपसे मिलकर खुशी हुई।", "transliteration": "main Ravi hoon. aapse milkar khushi hui." }
+        ]
+      },
+      {
+        "rule_en": "The pattern for asking about well-being is: 'How are you?' with the response: 'I am fine, thank you. And you?'",
+        "rule_hi": "कुशलता पूछने का ढांचा है: 'How are you?' और उत्तर: 'I am fine, thank you. And you?'",
+        "examples": [
+          { "en": "How are you? — I am fine, thank you. And you?", "hi": "आप कैसे हैं? — मैं ठीक हूँ, धन्यवाद। और आप?", "transliteration": "aap kaise hain? — main theek hoon, dhanyavaad. aur aap?" },
+          { "en": "How are you? — I am good, thanks!", "hi": "आप कैसे हैं? — मैं अच्छा/अच्छी हूँ, शुक्रिया!", "transliteration": "aap kaise hain? — main achha/achhi hoon, shukriya!" }
+        ]
+      },
+      {
+        "rule_en": "Common farewell patterns: 'Goodbye', 'Bye', 'See you later', 'See you tomorrow', 'Good night'.",
+        "rule_hi": "सामान्य विदाई के ढांचे: 'Goodbye', 'Bye', 'See you later', 'See you tomorrow', 'Good night'।",
+        "examples": [
+          { "en": "Okay, goodbye! See you tomorrow.", "hi": "अच्छा, अलविदा! कल मिलते हैं।", "transliteration": "achha, alvida! kal milte hain." },
+          { "en": "Good night! Sleep well.", "hi": "शुभ रात्रि! अच्छी नींद लें।", "transliteration": "shubh ratri! achhi neend lein." }
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake_en": "Using 'Good night' as a greeting when arriving (it is only for departing or before sleep).",
+        "mistake_hi": "आने पर 'Good night' बोलना (यह सिर्फ़ जाते समय या सोने से पहले बोलते हैं)।",
+        "incorrect": "(Arriving at 9 PM) Good night, everyone!",
+        "correct": "(Arriving at 9 PM) Good evening, everyone!",
+        "explanation_en": "'Good night' is a farewell, not a greeting. Use 'Good evening' when meeting people in the evening.",
+        "explanation_hi": "'Good night' विदाई है, अभिवादन नहीं। शाम को मिलते समय 'Good evening' बोलें।"
+      },
+      {
+        "mistake_en": "Saying 'I am fine' without adding 'thank you' — which can sound abrupt.",
+        "mistake_hi": "'Thank you' बिना 'I am fine' बोलना — जो रूखा लग सकता है।",
+        "incorrect": "How are you? — Fine.",
+        "correct": "How are you? — I am fine, thank you!",
+        "explanation_en": "Adding 'thank you' makes the response polite and complete, which is very important in English conversation.",
+        "explanation_hi": "'Thank you' जोड़ने से उत्तर विनम्र और पूर्ण लगता है, जो अंग्रेज़ी बातचीत में बहुत ज़रूरी है।"
+      },
+      {
+        "mistake_en": "Saying 'Myself Ravi' instead of 'My name is Ravi' or 'I am Ravi'.",
+        "mistake_hi": "'My name is Ravi' या 'I am Ravi' की जगह 'Myself Ravi' बोलना।",
+        "incorrect": "Hello, myself Ravi.",
+        "correct": "Hello, my name is Ravi. / Hello, I am Ravi.",
+        "explanation_en": "'Myself Ravi' is a very common error in Indian English. The correct forms are 'My name is...' or 'I am...'.",
+        "explanation_hi": "'Myself Ravi' भारतीय अंग्रेज़ी में बहुत आम गलती है। सही तरीका है 'My name is...' या 'I am...'।"
+      }
+    ],
+    "summary_table": {
+      "headers": ["Situation", "English", "Hindi"],
+      "rows": [
+        ["Meeting (morning)", "Good morning!", "सुप्रभात!"],
+        ["Meeting (evening)", "Good evening!", "नमस्ते! (शाम)"],
+        ["Introduction", "My name is Priya.", "मेरा नाम प्रिया है।"],
+        ["Asking name", "What is your name?", "आपका नाम क्या है?"],
+        ["Asking well-being", "How are you?", "आप कैसे हैं?"],
+        ["Responding", "I am fine, thank you.", "मैं ठीक हूँ, धन्यवाद।"],
+        ["Departing", "Goodbye! See you.", "अलविदा! फिर मिलेंगे।"],
+        ["Before sleep", "Good night!", "शुभ रात्रि!"]
+      ]
+    }
+  }
+]

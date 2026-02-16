@@ -1,0 +1,821 @@
+{
+  "id": "course_a1_01",
+  "title_en": "First Steps",
+  "title_hi": "पहला कदम",
+  "title_hi_roman": "Pehla Kadam",
+  "cefr_level": "A1",
+  "course_number": 1,
+  "description_en": "Begin your English journey with everyday greetings, introductions, numbers, colors, and family words.",
+  "description_hi": "रोज़मर्रा के अभिवादन, परिचय, संख्याओं, रंगों और परिवार के शब्दों के साथ अपनी अंग्रेज़ी यात्रा शुरू करें।",
+  "modules": [
+    {
+      "id": "mod_a1_01_01",
+      "title_en": "Greetings & Introductions",
+      "title_hi": "अभिवादन और परिचय",
+      "module_number": 1,
+      "description_en": "Learn how to greet people, introduce yourself, and use basic polite words in English.",
+      "description_hi": "लोगों का अभिवादन करना, अपना परिचय देना और अंग्रेज़ी में बुनियादी विनम्र शब्द सीखें।",
+      "lessons": [
+        {
+          "id": "les_a1_01_01_01",
+          "title_en": "Hello & Goodbye",
+          "title_hi": "नमस्ते और अलविदा",
+          "lesson_number": 1,
+          "description_en": "Learn common English greetings and farewells.",
+          "description_hi": "अंग्रेज़ी में सामान्य अभिवादन और विदाई के शब्द सीखें।",
+          "xp_reward": 50,
+          "estimated_minutes": 8,
+          "activities": [
+            {
+              "id": "act_a1_01_01_01_01",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the greeting.",
+              "instruction_hi": "सुनें और अभिवादन दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Hello",
+                "display_text_en": "Hello",
+                "display_text_hi": "नमस्ते",
+                "transliteration": "heh-LOW",
+                "phonetic_hint": "हेलो"
+              }
+            },
+            {
+              "id": "act_a1_01_01_01_02",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat.",
+              "instruction_hi": "सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Good morning",
+                "display_text_en": "Good morning",
+                "display_text_hi": "सुप्रभात",
+                "transliteration": "gud MOR-ning",
+                "phonetic_hint": "गुड मॉर्निंग"
+              }
+            },
+            {
+              "id": "act_a1_01_01_01_03",
+              "type": "mcq",
+              "instruction_en": "What does 'Goodbye' mean in Hindi?",
+              "instruction_hi": "'Goodbye' का हिंदी में क्या मतलब है?",
+              "points": 5,
+              "content": {
+                "question_en": "What does 'Goodbye' mean?",
+                "question_hi": "'Goodbye' का क्या मतलब है?",
+                "options": [
+                  { "id": "a", "text_en": "Hello", "text_hi": "नमस्ते" },
+                  { "id": "b", "text_en": "Goodbye", "text_hi": "अलविदा" },
+                  { "id": "c", "text_en": "Thank you", "text_hi": "धन्यवाद" },
+                  { "id": "d", "text_en": "Sorry", "text_hi": "माफ़ कीजिए" }
+                ],
+                "correct_option_id": "b"
+              }
+            },
+            {
+              "id": "act_a1_01_01_01_04",
+              "type": "match_pairs",
+              "instruction_en": "Match the English greetings with their Hindi meanings.",
+              "instruction_hi": "अंग्रेज़ी अभिवादन को उनके हिंदी अर्थ से मिलाएं।",
+              "points": 10,
+              "content": {
+                "pairs": [
+                  { "left_en": "Hello", "right_hi": "नमस्ते" },
+                  { "left_en": "Good morning", "right_hi": "सुप्रभात" },
+                  { "left_en": "Good night", "right_hi": "शुभ रात्रि" },
+                  { "left_en": "Bye", "right_hi": "अलविदा" }
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_01_05",
+              "type": "translate_eh",
+              "instruction_en": "Translate this English word to Hindi.",
+              "instruction_hi": "इस अंग्रेज़ी शब्द का हिंदी में अनुवाद करें।",
+              "points": 5,
+              "content": {
+                "source_text_en": "Hi",
+                "acceptable_answers_hi": ["नमस्ते", "हाय", "हैलो"],
+                "hint_hi": "यह 'Hello' का छोटा रूप है।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_01_06",
+              "type": "true_false",
+              "instruction_en": "Is this statement true or false?",
+              "instruction_hi": "क्या यह कथन सही है या गलत?",
+              "points": 5,
+              "content": {
+                "statement_en": "'Good night' is used when you meet someone in the morning.",
+                "statement_hi": "'Good night' का उपयोग सुबह किसी से मिलने पर होता है।",
+                "correct_answer": false,
+                "explanation_en": "'Good night' is used when saying goodbye at night or before sleeping.",
+                "explanation_hi": "'Good night' का उपयोग रात को अलविदा कहते समय या सोने से पहले होता है।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "les_a1_01_01_02",
+          "title_en": "My Name Is...",
+          "title_hi": "मेरा नाम है...",
+          "lesson_number": 2,
+          "description_en": "Learn how to introduce yourself and ask someone's name.",
+          "description_hi": "अपना परिचय देना और किसी का नाम पूछना सीखें।",
+          "xp_reward": 50,
+          "estimated_minutes": 8,
+          "activities": [
+            {
+              "id": "act_a1_01_01_02_01",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the sentence.",
+              "instruction_hi": "वाक्य सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "My name is Priya.",
+                "display_text_en": "My name is Priya.",
+                "display_text_hi": "मेरा नाम प्रिया है।",
+                "transliteration": "mai neim iz Priya",
+                "phonetic_hint": "माय नेम इज़ प्रिया"
+              }
+            },
+            {
+              "id": "act_a1_01_01_02_02",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the question.",
+              "instruction_hi": "सवाल सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "What is your name?",
+                "display_text_en": "What is your name?",
+                "display_text_hi": "आपका नाम क्या है?",
+                "transliteration": "vot iz yor neim",
+                "phonetic_hint": "वॉट इज़ योर नेम"
+              }
+            },
+            {
+              "id": "act_a1_01_01_02_03",
+              "type": "fill_blank",
+              "instruction_en": "Fill in the blank with the correct word.",
+              "instruction_hi": "सही शब्द से खाली जगह भरें।",
+              "points": 5,
+              "content": {
+                "sentence_template_en": "My ___ is Rahul.",
+                "sentence_template_hi": "मेरा ___ राहुल है।",
+                "correct_answer": "name",
+                "acceptable_answers": ["name"],
+                "hint_en": "Think about what you call yourself.",
+                "hint_hi": "सोचिए कि आप खुद को क्या कहते हैं।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_02_04",
+              "type": "mcq",
+              "instruction_en": "Choose the correct response when someone says 'Nice to meet you'.",
+              "instruction_hi": "जब कोई 'Nice to meet you' कहे तो सही उत्तर चुनें।",
+              "points": 5,
+              "content": {
+                "question_en": "Someone says: 'Nice to meet you.' What do you say?",
+                "question_hi": "कोई कहता है: 'Nice to meet you.' आप क्या कहेंगे?",
+                "options": [
+                  { "id": "a", "text_en": "Nice to meet you too.", "text_hi": "आपसे मिलकर भी खुशी हुई।" },
+                  { "id": "b", "text_en": "Goodbye.", "text_hi": "अलविदा।" },
+                  { "id": "c", "text_en": "Good night.", "text_hi": "शुभ रात्रि।" },
+                  { "id": "d", "text_en": "Thank you sorry.", "text_hi": "धन्यवाद माफ़ कीजिए।" }
+                ],
+                "correct_option_id": "a"
+              }
+            },
+            {
+              "id": "act_a1_01_01_02_05",
+              "type": "sentence_order",
+              "instruction_en": "Arrange the words to make a correct sentence.",
+              "instruction_hi": "शब्दों को सही क्रम में लगाकर वाक्य बनाएं।",
+              "points": 10,
+              "content": {
+                "jumbled_words": ["name", "is", "My", "Amit"],
+                "correct_order": ["My", "name", "is", "Amit"],
+                "correct_sentence_en": "My name is Amit.",
+                "correct_sentence_hi": "मेरा नाम अमित है।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_02_06",
+              "type": "translate_he",
+              "instruction_en": "Translate this Hindi sentence to English.",
+              "instruction_hi": "इस हिंदी वाक्य का अंग्रेज़ी में अनुवाद करें।",
+              "points": 10,
+              "content": {
+                "source_text_hi": "आपका नाम क्या है?",
+                "acceptable_answers_en": ["What is your name?", "What is your name"],
+                "hint_en": "Ask about someone's name."
+              }
+            }
+          ]
+        },
+        {
+          "id": "les_a1_01_01_03",
+          "title_en": "How Are You?",
+          "title_hi": "आप कैसे हैं?",
+          "lesson_number": 3,
+          "description_en": "Learn to ask about someone's well-being and respond.",
+          "description_hi": "किसी की कुशलता पूछना और उत्तर देना सीखें।",
+          "xp_reward": 50,
+          "estimated_minutes": 8,
+          "activities": [
+            {
+              "id": "act_a1_01_01_03_01",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the question.",
+              "instruction_hi": "सवाल सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "How are you?",
+                "display_text_en": "How are you?",
+                "display_text_hi": "आप कैसे हैं?",
+                "transliteration": "hau aar yoo",
+                "phonetic_hint": "हाउ आर यू"
+              }
+            },
+            {
+              "id": "act_a1_01_01_03_02",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the answer.",
+              "instruction_hi": "उत्तर सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "I am fine, thank you.",
+                "display_text_en": "I am fine, thank you.",
+                "display_text_hi": "मैं ठीक हूँ, धन्यवाद।",
+                "transliteration": "ai em fain, thaenk yoo",
+                "phonetic_hint": "आइ एम फ़ाइन, थैंक यू"
+              }
+            },
+            {
+              "id": "act_a1_01_01_03_03",
+              "type": "mcq",
+              "instruction_en": "Choose the best reply to 'How are you?'",
+              "instruction_hi": "'How are you?' का सबसे अच्छा जवाब चुनें।",
+              "points": 5,
+              "content": {
+                "question_en": "How do you reply to 'How are you?'",
+                "question_hi": "'How are you?' का जवाब कैसे दें?",
+                "options": [
+                  { "id": "a", "text_en": "I am fine, thank you.", "text_hi": "मैं ठीक हूँ, धन्यवाद।" },
+                  { "id": "b", "text_en": "My name is Ravi.", "text_hi": "मेरा नाम रवि है।" },
+                  { "id": "c", "text_en": "Good night.", "text_hi": "शुभ रात्रि।" },
+                  { "id": "d", "text_en": "Red and blue.", "text_hi": "लाल और नीला।" }
+                ],
+                "correct_option_id": "a"
+              }
+            },
+            {
+              "id": "act_a1_01_01_03_04",
+              "type": "fill_blank",
+              "instruction_en": "Fill in the blank.",
+              "instruction_hi": "खाली जगह भरें।",
+              "points": 5,
+              "content": {
+                "sentence_template_en": "I am ___, thank you.",
+                "sentence_template_hi": "मैं ___ हूँ, धन्यवाद।",
+                "correct_answer": "fine",
+                "acceptable_answers": ["fine", "good", "well"],
+                "hint_en": "A word that means you are okay.",
+                "hint_hi": "एक शब्द जिसका मतलब है कि आप ठीक हैं।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_03_05",
+              "type": "sentence_order",
+              "instruction_en": "Arrange the words to form a question.",
+              "instruction_hi": "शब्दों को सही क्रम में लगाकर सवाल बनाएं।",
+              "points": 10,
+              "content": {
+                "jumbled_words": ["are", "How", "you"],
+                "correct_order": ["How", "are", "you"],
+                "correct_sentence_en": "How are you?",
+                "correct_sentence_hi": "आप कैसे हैं?"
+              }
+            },
+            {
+              "id": "act_a1_01_01_03_06",
+              "type": "translate_eh",
+              "instruction_en": "Translate to Hindi.",
+              "instruction_hi": "हिंदी में अनुवाद करें।",
+              "points": 5,
+              "content": {
+                "source_text_en": "Thank you",
+                "acceptable_answers_hi": ["धन्यवाद", "शुक्रिया"],
+                "hint_hi": "किसी को आभार प्रकट करने के लिए।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "les_a1_01_01_04",
+          "title_en": "Yes and No",
+          "title_hi": "हाँ और ना",
+          "lesson_number": 4,
+          "description_en": "Learn basic affirmative and polite words like yes, no, please, thank you, sorry, and excuse me.",
+          "description_hi": "हाँ, ना, कृपया, धन्यवाद, माफ़ कीजिए जैसे बुनियादी विनम्र शब्द सीखें।",
+          "xp_reward": 50,
+          "estimated_minutes": 8,
+          "activities": [
+            {
+              "id": "act_a1_01_01_04_01",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat.",
+              "instruction_hi": "सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Yes",
+                "display_text_en": "Yes",
+                "display_text_hi": "हाँ",
+                "transliteration": "yes",
+                "phonetic_hint": "येस"
+              }
+            },
+            {
+              "id": "act_a1_01_01_04_02",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat.",
+              "instruction_hi": "सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Excuse me",
+                "display_text_en": "Excuse me",
+                "display_text_hi": "माफ़ कीजिए / सुनिए",
+                "transliteration": "iks-KYOOZ mee",
+                "phonetic_hint": "एक्सक्यूज़ मी"
+              }
+            },
+            {
+              "id": "act_a1_01_01_04_03",
+              "type": "match_pairs",
+              "instruction_en": "Match the English words with their Hindi meanings.",
+              "instruction_hi": "अंग्रेज़ी शब्दों को उनके हिंदी अर्थ से मिलाएं।",
+              "points": 10,
+              "content": {
+                "pairs": [
+                  { "left_en": "Yes", "right_hi": "हाँ" },
+                  { "left_en": "No", "right_hi": "नहीं" },
+                  { "left_en": "Please", "right_hi": "कृपया" },
+                  { "left_en": "Sorry", "right_hi": "माफ़ कीजिए" },
+                  { "left_en": "Thank you", "right_hi": "धन्यवाद" }
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_04_04",
+              "type": "mcq",
+              "instruction_en": "What do you say when you accidentally bump into someone?",
+              "instruction_hi": "जब आप गलती से किसी से टकरा जाएं तो क्या कहेंगे?",
+              "points": 5,
+              "content": {
+                "question_en": "You accidentally step on someone's foot. What do you say?",
+                "question_hi": "आपका पैर गलती से किसी के पैर पर पड़ गया। आप क्या कहेंगे?",
+                "options": [
+                  { "id": "a", "text_en": "Yes", "text_hi": "हाँ" },
+                  { "id": "b", "text_en": "No", "text_hi": "नहीं" },
+                  { "id": "c", "text_en": "Sorry", "text_hi": "माफ़ कीजिए" },
+                  { "id": "d", "text_en": "Goodbye", "text_hi": "अलविदा" }
+                ],
+                "correct_option_id": "c"
+              }
+            },
+            {
+              "id": "act_a1_01_01_04_05",
+              "type": "true_false",
+              "instruction_en": "Is this statement true or false?",
+              "instruction_hi": "क्या यह कथन सही है या गलत?",
+              "points": 5,
+              "content": {
+                "statement_en": "'Please' is a polite word used when making a request.",
+                "statement_hi": "'Please' एक विनम्र शब्द है जो अनुरोध करते समय प्रयोग होता है।",
+                "correct_answer": true,
+                "explanation_en": "Yes! 'Please' makes your request polite, just like 'कृपया' in Hindi.",
+                "explanation_hi": "हाँ! 'Please' आपके अनुरोध को विनम्र बनाता है, जैसे हिंदी में 'कृपया'।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_04_06",
+              "type": "translate_he",
+              "instruction_en": "Translate this Hindi word to English.",
+              "instruction_hi": "इस हिंदी शब्द का अंग्रेज़ी में अनुवाद करें।",
+              "points": 5,
+              "content": {
+                "source_text_hi": "धन्यवाद",
+                "acceptable_answers_en": ["Thank you", "Thanks"],
+                "hint_en": "You say this to show gratitude."
+              }
+            }
+          ]
+        },
+        {
+          "id": "les_a1_01_01_05",
+          "title_en": "Numbers 1-10",
+          "title_hi": "गिनती 1-10",
+          "lesson_number": 5,
+          "description_en": "Learn to count from one to ten in English.",
+          "description_hi": "अंग्रेज़ी में एक से दस तक गिनती सीखें।",
+          "xp_reward": 50,
+          "estimated_minutes": 10,
+          "activities": [
+            {
+              "id": "act_a1_01_01_05_01",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the numbers.",
+              "instruction_hi": "संख्याएं सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "One, two, three, four, five",
+                "display_text_en": "1 - One, 2 - Two, 3 - Three, 4 - Four, 5 - Five",
+                "display_text_hi": "1 - एक, 2 - दो, 3 - तीन, 4 - चार, 5 - पाँच",
+                "transliteration": "wun, too, three, for, faiv",
+                "phonetic_hint": "वन, टू, थ्री, फ़ोर, फ़ाइव"
+              }
+            },
+            {
+              "id": "act_a1_01_01_05_02",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the numbers.",
+              "instruction_hi": "संख्याएं सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Six, seven, eight, nine, ten",
+                "display_text_en": "6 - Six, 7 - Seven, 8 - Eight, 9 - Nine, 10 - Ten",
+                "display_text_hi": "6 - छह, 7 - सात, 8 - आठ, 9 - नौ, 10 - दस",
+                "transliteration": "siks, SEH-vun, eit, nain, ten",
+                "phonetic_hint": "सिक्स, सेवन, एट, नाइन, टेन"
+              }
+            },
+            {
+              "id": "act_a1_01_01_05_03",
+              "type": "match_pairs",
+              "instruction_en": "Match the English numbers with their Hindi equivalents.",
+              "instruction_hi": "अंग्रेज़ी संख्याओं को उनके हिंदी समकक्ष से मिलाएं।",
+              "points": 10,
+              "content": {
+                "pairs": [
+                  { "left_en": "One", "right_hi": "एक" },
+                  { "left_en": "Three", "right_hi": "तीन" },
+                  { "left_en": "Five", "right_hi": "पाँच" },
+                  { "left_en": "Seven", "right_hi": "सात" },
+                  { "left_en": "Ten", "right_hi": "दस" }
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_05_04",
+              "type": "mcq",
+              "instruction_en": "What number comes after 'seven'?",
+              "instruction_hi": "'Seven' के बाद कौन सी संख्या आती है?",
+              "points": 5,
+              "content": {
+                "question_en": "What comes after seven?",
+                "question_hi": "सात के बाद क्या आता है?",
+                "options": [
+                  { "id": "a", "text_en": "Six", "text_hi": "छह" },
+                  { "id": "b", "text_en": "Eight", "text_hi": "आठ" },
+                  { "id": "c", "text_en": "Nine", "text_hi": "नौ" },
+                  { "id": "d", "text_en": "Five", "text_hi": "पाँच" }
+                ],
+                "correct_option_id": "b"
+              }
+            },
+            {
+              "id": "act_a1_01_01_05_05",
+              "type": "fill_blank",
+              "instruction_en": "Fill in the missing number.",
+              "instruction_hi": "छूटी हुई संख्या भरें।",
+              "points": 5,
+              "content": {
+                "sentence_template_en": "One, two, ___, four, five.",
+                "sentence_template_hi": "वन, टू, ___, फ़ोर, फ़ाइव।",
+                "correct_answer": "three",
+                "acceptable_answers": ["three", "Three"],
+                "hint_en": "The number between two and four.",
+                "hint_hi": "दो और चार के बीच की संख्या।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_05_06",
+              "type": "translate_he",
+              "instruction_en": "Write the English word for this Hindi number.",
+              "instruction_hi": "इस हिंदी संख्या के लिए अंग्रेज़ी शब्द लिखें।",
+              "points": 5,
+              "content": {
+                "source_text_hi": "नौ",
+                "acceptable_answers_en": ["Nine", "nine"],
+                "hint_en": "The number before ten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "les_a1_01_01_06",
+          "title_en": "My Family",
+          "title_hi": "मेरा परिवार",
+          "lesson_number": 6,
+          "description_en": "Learn English words for close family members.",
+          "description_hi": "करीबी परिवार के सदस्यों के लिए अंग्रेज़ी शब्द सीखें।",
+          "xp_reward": 50,
+          "estimated_minutes": 8,
+          "activities": [
+            {
+              "id": "act_a1_01_01_06_01",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the family words.",
+              "instruction_hi": "परिवार के शब्द सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Mother, Father",
+                "display_text_en": "Mother / Father",
+                "display_text_hi": "माँ / पिता",
+                "transliteration": "MUH-ther, FAA-ther",
+                "phonetic_hint": "मदर, फ़ादर"
+              }
+            },
+            {
+              "id": "act_a1_01_01_06_02",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat.",
+              "instruction_hi": "सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Son, Daughter",
+                "display_text_en": "Son / Daughter",
+                "display_text_hi": "बेटा / बेटी",
+                "transliteration": "sun, DAW-ter",
+                "phonetic_hint": "सन, डॉटर"
+              }
+            },
+            {
+              "id": "act_a1_01_01_06_03",
+              "type": "match_pairs",
+              "instruction_en": "Match the English family words with their Hindi meanings.",
+              "instruction_hi": "अंग्रेज़ी परिवार के शब्दों को उनके हिंदी अर्थ से मिलाएं।",
+              "points": 10,
+              "content": {
+                "pairs": [
+                  { "left_en": "Mother", "right_hi": "माँ" },
+                  { "left_en": "Father", "right_hi": "पिता" },
+                  { "left_en": "Son", "right_hi": "बेटा" },
+                  { "left_en": "Daughter", "right_hi": "बेटी" },
+                  { "left_en": "Husband", "right_hi": "पति" },
+                  { "left_en": "Wife", "right_hi": "पत्नी" }
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_06_04",
+              "type": "mcq",
+              "instruction_en": "What is the English word for 'पत्नी'?",
+              "instruction_hi": "'पत्नी' के लिए अंग्रेज़ी शब्द क्या है?",
+              "points": 5,
+              "content": {
+                "question_en": "What is the English word for 'पत्नी'?",
+                "question_hi": "'पत्नी' को अंग्रेज़ी में क्या कहते हैं?",
+                "options": [
+                  { "id": "a", "text_en": "Husband", "text_hi": "पति" },
+                  { "id": "b", "text_en": "Wife", "text_hi": "पत्नी" },
+                  { "id": "c", "text_en": "Daughter", "text_hi": "बेटी" },
+                  { "id": "d", "text_en": "Mother", "text_hi": "माँ" }
+                ],
+                "correct_option_id": "b"
+              }
+            },
+            {
+              "id": "act_a1_01_01_06_05",
+              "type": "fill_blank",
+              "instruction_en": "Fill in the blank with the correct family word.",
+              "instruction_hi": "सही परिवार के शब्द से खाली जगह भरें।",
+              "points": 5,
+              "content": {
+                "sentence_template_en": "She is my ___. She gave birth to me.",
+                "sentence_template_hi": "वह मेरी ___ हैं। उन्होंने मुझे जन्म दिया।",
+                "correct_answer": "mother",
+                "acceptable_answers": ["mother", "Mother", "mom"],
+                "hint_en": "The woman who raised you.",
+                "hint_hi": "वह महिला जिसने आपको पाला।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_06_06",
+              "type": "translate_eh",
+              "instruction_en": "Translate to Hindi.",
+              "instruction_hi": "हिंदी में अनुवाद करें।",
+              "points": 5,
+              "content": {
+                "source_text_en": "Father",
+                "acceptable_answers_hi": ["पिता", "पापा", "बाप"],
+                "hint_hi": "परिवार में पुरुष अभिभावक।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "les_a1_01_01_07",
+          "title_en": "Colors",
+          "title_hi": "रंग",
+          "lesson_number": 7,
+          "description_en": "Learn the names of basic colors in English.",
+          "description_hi": "अंग्रेज़ी में बुनियादी रंगों के नाम सीखें।",
+          "xp_reward": 50,
+          "estimated_minutes": 8,
+          "activities": [
+            {
+              "id": "act_a1_01_01_07_01",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the color names.",
+              "instruction_hi": "रंगों के नाम सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Red, Blue, Green",
+                "display_text_en": "Red / Blue / Green",
+                "display_text_hi": "लाल / नीला / हरा",
+                "transliteration": "red, bloo, green",
+                "phonetic_hint": "रेड, ब्लू, ग्रीन"
+              }
+            },
+            {
+              "id": "act_a1_01_01_07_02",
+              "type": "listen_repeat",
+              "instruction_en": "Listen and repeat the color names.",
+              "instruction_hi": "रंगों के नाम सुनें और दोहराएं।",
+              "points": 5,
+              "content": {
+                "audio_text": "Yellow, White, Black",
+                "display_text_en": "Yellow / White / Black",
+                "display_text_hi": "पीला / सफ़ेद / काला",
+                "transliteration": "YEH-low, wait, blaek",
+                "phonetic_hint": "येलो, वाइट, ब्लैक"
+              }
+            },
+            {
+              "id": "act_a1_01_01_07_03",
+              "type": "match_pairs",
+              "instruction_en": "Match the English color names with their Hindi meanings.",
+              "instruction_hi": "अंग्रेज़ी रंगों के नाम उनके हिंदी अर्थ से मिलाएं।",
+              "points": 10,
+              "content": {
+                "pairs": [
+                  { "left_en": "Red", "right_hi": "लाल" },
+                  { "left_en": "Blue", "right_hi": "नीला" },
+                  { "left_en": "Green", "right_hi": "हरा" },
+                  { "left_en": "Yellow", "right_hi": "पीला" },
+                  { "left_en": "White", "right_hi": "सफ़ेद" },
+                  { "left_en": "Black", "right_hi": "काला" }
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_07_04",
+              "type": "mcq",
+              "instruction_en": "The sky is usually this color. Which color?",
+              "instruction_hi": "आसमान आमतौर पर इस रंग का होता है। कौन सा रंग?",
+              "points": 5,
+              "content": {
+                "question_en": "What color is the sky?",
+                "question_hi": "आसमान किस रंग का होता है?",
+                "options": [
+                  { "id": "a", "text_en": "Red", "text_hi": "लाल" },
+                  { "id": "b", "text_en": "Green", "text_hi": "हरा" },
+                  { "id": "c", "text_en": "Blue", "text_hi": "नीला" },
+                  { "id": "d", "text_en": "Black", "text_hi": "काला" }
+                ],
+                "correct_option_id": "c"
+              }
+            },
+            {
+              "id": "act_a1_01_01_07_05",
+              "type": "true_false",
+              "instruction_en": "Is this statement true or false?",
+              "instruction_hi": "क्या यह कथन सही है या गलत?",
+              "points": 5,
+              "content": {
+                "statement_en": "The English word for 'हरा' is 'Green'.",
+                "statement_hi": "'हरा' का अंग्रेज़ी शब्द 'Green' है।",
+                "correct_answer": true,
+                "explanation_en": "Correct! 'हरा' is 'Green' in English. Think of green trees and grass.",
+                "explanation_hi": "सही! 'हरा' अंग्रेज़ी में 'Green' होता है। हरे पेड़ों और घास के बारे में सोचें।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_07_06",
+              "type": "translate_he",
+              "instruction_en": "Translate this Hindi word to English.",
+              "instruction_hi": "इस हिंदी शब्द का अंग्रेज़ी में अनुवाद करें।",
+              "points": 5,
+              "content": {
+                "source_text_hi": "पीला",
+                "acceptable_answers_en": ["Yellow", "yellow"],
+                "hint_en": "The color of a sunflower or turmeric (haldi)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "les_a1_01_01_08",
+          "title_en": "Review: Let's Practice!",
+          "title_hi": "दोहराएं: आइए अभ्यास करें!",
+          "lesson_number": 8,
+          "description_en": "Review everything you have learned in Lessons 1-7.",
+          "description_hi": "पाठ 1-7 में जो कुछ सीखा है उसकी समीक्षा करें।",
+          "xp_reward": 75,
+          "estimated_minutes": 12,
+          "activities": [
+            {
+              "id": "act_a1_01_01_08_01",
+              "type": "mcq",
+              "instruction_en": "Choose the correct greeting for the morning.",
+              "instruction_hi": "सुबह के लिए सही अभिवादन चुनें।",
+              "points": 5,
+              "content": {
+                "question_en": "It is 8:00 AM. What do you say?",
+                "question_hi": "सुबह 8 बजे हैं। आप क्या कहेंगे?",
+                "options": [
+                  { "id": "a", "text_en": "Good night", "text_hi": "शुभ रात्रि" },
+                  { "id": "b", "text_en": "Good morning", "text_hi": "सुप्रभात" },
+                  { "id": "c", "text_en": "Goodbye", "text_hi": "अलविदा" },
+                  { "id": "d", "text_en": "Sorry", "text_hi": "माफ़ कीजिए" }
+                ],
+                "correct_option_id": "b"
+              }
+            },
+            {
+              "id": "act_a1_01_01_08_02",
+              "type": "fill_blank",
+              "instruction_en": "Complete the introduction.",
+              "instruction_hi": "परिचय पूरा करें।",
+              "points": 5,
+              "content": {
+                "sentence_template_en": "Hello! My ___ is Sunita. Nice to meet you.",
+                "sentence_template_hi": "नमस्ते! मेरा ___ सुनीता है। आपसे मिलकर खुशी हुई।",
+                "correct_answer": "name",
+                "acceptable_answers": ["name"],
+                "hint_en": "What you call yourself.",
+                "hint_hi": "जिससे आपको पहचाना जाता है।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_08_03",
+              "type": "match_pairs",
+              "instruction_en": "Match words from different lessons with their Hindi meanings.",
+              "instruction_hi": "अलग-अलग पाठों के शब्दों को उनके हिंदी अर्थ से मिलाएं।",
+              "points": 10,
+              "content": {
+                "pairs": [
+                  { "left_en": "Hello", "right_hi": "नमस्ते" },
+                  { "left_en": "Mother", "right_hi": "माँ" },
+                  { "left_en": "Red", "right_hi": "लाल" },
+                  { "left_en": "Five", "right_hi": "पाँच" },
+                  { "left_en": "Thank you", "right_hi": "धन्यवाद" }
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_08_04",
+              "type": "sentence_order",
+              "instruction_en": "Arrange the words to form a correct sentence.",
+              "instruction_hi": "शब्दों को सही क्रम में लगाकर वाक्य बनाएं।",
+              "points": 10,
+              "content": {
+                "jumbled_words": ["am", "I", "fine", "you", "thank"],
+                "correct_order": ["I", "am", "fine", "thank", "you"],
+                "correct_sentence_en": "I am fine, thank you.",
+                "correct_sentence_hi": "मैं ठीक हूँ, धन्यवाद।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_08_05",
+              "type": "translate_he",
+              "instruction_en": "Translate to English.",
+              "instruction_hi": "अंग्रेज़ी में अनुवाद करें।",
+              "points": 10,
+              "content": {
+                "source_text_hi": "मेरा नाम राहुल है।",
+                "acceptable_answers_en": ["My name is Rahul.", "My name is Rahul"],
+                "hint_en": "Introduce yourself as Rahul."
+              }
+            },
+            {
+              "id": "act_a1_01_01_08_06",
+              "type": "true_false",
+              "instruction_en": "Is this statement true or false?",
+              "instruction_hi": "क्या यह कथन सही है या गलत?",
+              "points": 5,
+              "content": {
+                "statement_en": "The English word for 'पिता' is 'Mother'.",
+                "statement_hi": "'पिता' का अंग्रेज़ी शब्द 'Mother' है।",
+                "correct_answer": false,
+                "explanation_en": "'पिता' means 'Father', not 'Mother'. 'Mother' means 'माँ'.",
+                "explanation_hi": "'पिता' का मतलब 'Father' होता है, 'Mother' नहीं। 'Mother' का मतलब 'माँ' होता है।"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
