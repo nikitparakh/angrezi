@@ -1,13 +1,26 @@
 import SwiftUI
 
 struct SplashView: View {
+    @Environment(ProgressService.self) private var progressService
+
     @State private var isActive = false
+    @State private var showOnboarding = false
     @State private var opacity = 0.0
     @State private var scale = 0.8
 
     var body: some View {
         if isActive {
-            RootView()
+            if showOnboarding {
+                OnboardingContainerView(onComplete: {
+                    let profile = progressService.getOrCreateProfile()
+                    profile.onboardingCompleted = true
+                    withAnimation(.easeInOut(duration: 0.3)) {
+                        showOnboarding = false
+                    }
+                })
+            } else {
+                RootView()
+            }
         } else {
             VStack(spacing: Theme.Spacing.lg) {
                 Spacer()
@@ -38,8 +51,13 @@ struct SplashView: View {
                     opacity = 1.0
                     scale = 1.0
                 }
+
+                let profile = progressService.getOrCreateProfile()
+                let needsOnboarding = !profile.onboardingCompleted
+
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
                     withAnimation(.easeInOut(duration: 0.3)) {
+                        showOnboarding = needsOnboarding
                         isActive = true
                     }
                 }

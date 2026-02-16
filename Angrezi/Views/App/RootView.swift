@@ -45,7 +45,7 @@ struct RootView: View {
 
             // Profile Tab
             NavigationStack(path: $router.profilePath) {
-                ProfilePlaceholderView()
+                ProfileView()
                     .navigationDestination(for: Route.self) { route in
                         routeDestination(route)
                     }
@@ -75,37 +75,15 @@ struct RootView: View {
         case .reviewSession:
             ReviewSessionView()
         case .vocabularyBrowser:
-            Text("शब्दकोश (Vocabulary) — Coming Soon")
-        case .vocabularyDetail:
-            Text("शब्द विवरण (Word Detail) — Coming Soon")
+            VocabularyBrowserView()
+        case .vocabularyDetail(let vocabularyId):
+            VocabularyDetailView(vocabularyId: vocabularyId)
         case .conversation:
             ConversationView()
         case .settings:
-            Text("सेटिंग्स (Settings) — Coming Soon")
+            SettingsView()
         case .onboarding:
-            Text("स्वागत (Welcome) — Coming Soon")
+            OnboardingContainerView(onComplete: {})
         }
-    }
-}
-
-// MARK: - Placeholder Views for Phase 5+
-
-struct ProfilePlaceholderView: View {
-    var body: some View {
-        VStack(spacing: Theme.Spacing.lg) {
-            Image(systemName: "person.circle")
-                .font(.system(size: 60))
-                .foregroundStyle(Theme.Colors.primary.opacity(0.3))
-
-            Text("मेरा प्रोफ़ाइल")
-                .font(.system(size: 24, weight: .bold, design: .rounded))
-                .foregroundStyle(Theme.Colors.textPrimary)
-
-            Text("Profile — Coming in Phase 5")
-                .font(.system(size: 15, weight: .regular, design: .rounded))
-                .foregroundStyle(Theme.Colors.textSecondary)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Theme.Colors.background)
     }
 }
