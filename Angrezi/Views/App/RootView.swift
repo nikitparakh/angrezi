@@ -33,7 +33,7 @@ struct RootView: View {
 
             // Review Tab
             NavigationStack(path: $router.reviewPath) {
-                ReviewPlaceholderView()
+                ReviewSessionView()
                     .navigationDestination(for: Route.self) { route in
                         routeDestination(route)
                     }
@@ -68,11 +68,12 @@ struct RootView: View {
         case .lessonList(let courseId, let moduleId):
             LessonListView(courseId: courseId, moduleId: moduleId)
         case .lessonPlayer(let courseId, let moduleId, let lessonId):
-            LessonPlayerPlaceholderView(courseId: courseId, moduleId: moduleId, lessonId: lessonId)
-        case .lessonComplete(let lessonId, let score, let xp):
-            LessonCompletePlaceholderView(lessonId: lessonId, score: score, xp: xp)
+            LessonPlayerView(courseId: courseId, moduleId: moduleId, lessonId: lessonId)
+        case .lessonComplete:
+            // Lesson complete is now handled inside LessonPlayerView
+            EmptyView()
         case .reviewSession:
-            ReviewPlaceholderView()
+            ReviewSessionView()
         case .vocabularyBrowser:
             Text("शब्दकोश (Vocabulary) — Coming Soon")
         case .vocabularyDetail:
@@ -87,27 +88,7 @@ struct RootView: View {
     }
 }
 
-// MARK: - Placeholder Views for Phase 2+
-
-struct ReviewPlaceholderView: View {
-    var body: some View {
-        VStack(spacing: Theme.Spacing.lg) {
-            Image(systemName: "arrow.clockwise.circle")
-                .font(.system(size: 60))
-                .foregroundStyle(Theme.Colors.primary.opacity(0.3))
-
-            Text("दोहराएं")
-                .font(.system(size: 24, weight: .bold, design: .rounded))
-                .foregroundStyle(Theme.Colors.textPrimary)
-
-            Text("Review — Coming in Phase 2")
-                .font(.system(size: 15, weight: .regular, design: .rounded))
-                .foregroundStyle(Theme.Colors.textSecondary)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Theme.Colors.background)
-    }
-}
+// MARK: - Placeholder Views for Phase 5+
 
 struct ProfilePlaceholderView: View {
     var body: some View {
@@ -123,66 +104,6 @@ struct ProfilePlaceholderView: View {
             Text("Profile — Coming in Phase 5")
                 .font(.system(size: 15, weight: .regular, design: .rounded))
                 .foregroundStyle(Theme.Colors.textSecondary)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Theme.Colors.background)
-    }
-}
-
-struct LessonPlayerPlaceholderView: View {
-    let courseId: String
-    let moduleId: String
-    let lessonId: String
-
-    @Environment(ContentService.self) private var contentService
-
-    var body: some View {
-        VStack(spacing: Theme.Spacing.lg) {
-            Image(systemName: "book.circle")
-                .font(.system(size: 60))
-                .foregroundStyle(Theme.Colors.primary)
-
-            if let lesson = contentService.lesson(courseId: courseId, moduleId: moduleId, lessonId: lessonId) {
-                Text(lesson.titleHi)
-                    .font(.system(size: 24, weight: .bold, design: .rounded))
-                    .foregroundStyle(Theme.Colors.textPrimary)
-
-                Text(lesson.titleEn)
-                    .font(.system(size: 17, weight: .regular, design: .rounded))
-                    .foregroundStyle(Theme.Colors.textSecondary)
-
-                Text("\(lesson.activities.count) गतिविधियाँ")
-                    .font(.system(size: 15, weight: .medium, design: .rounded))
-                    .foregroundStyle(Theme.Colors.primary)
-            }
-
-            Text("Lesson Player — Coming in Phase 2")
-                .font(.system(size: 15, weight: .regular, design: .rounded))
-                .foregroundStyle(Theme.Colors.textSecondary)
-                .padding(.top)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Theme.Colors.background)
-    }
-}
-
-struct LessonCompletePlaceholderView: View {
-    let lessonId: String
-    let score: Int
-    let xp: Int
-
-    var body: some View {
-        VStack(spacing: Theme.Spacing.lg) {
-            Text("🎉")
-                .font(.system(size: 60))
-
-            Text("बहुत अच्छा!")
-                .font(.system(size: 28, weight: .bold, design: .rounded))
-                .foregroundStyle(Theme.Colors.textPrimary)
-
-            Text("Score: \(score) • XP: +\(xp)")
-                .font(.system(size: 17, weight: .medium, design: .rounded))
-                .foregroundStyle(Theme.Colors.primary)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Theme.Colors.background)
