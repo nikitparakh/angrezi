@@ -7,7 +7,7 @@ enum AppConfig {
 
     // Feature Flags
     static let isVoiceEnabled = true
-    static let isAIEnabled = false     // Phase 4
+    static let isAIEnabled = true
 
     // Content
     static let maxNewVocabPerDay = 10

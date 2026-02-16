@@ -79,7 +79,7 @@ struct RootView: View {
         case .vocabularyDetail:
             Text("शब्द विवरण (Word Detail) — Coming Soon")
         case .conversation:
-            Text("बातचीत (Conversation) — Coming Soon")
+            ConversationView()
         case .settings:
             Text("सेटिंग्स (Settings) — Coming Soon")
         case .onboarding:

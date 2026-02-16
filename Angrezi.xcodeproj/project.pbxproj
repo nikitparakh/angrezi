@@ -21,6 +21,7 @@
 		17696A961FB69D3DF0BF665A /* Module.swift in Sources */ = {isa = PBXBuildFile; fileRef = F167BBB9776AA20DE462EC27 /* Module.swift */; };
 		20BCDC7A31AA2E04C45A3359 /* MCQActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C7B260713E3C366E00230F2 /* MCQActivityView.swift */; };
 		22179AA17F89877587A3CBCF /* HindiLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F3EE21AA5CE80E5823B7F6 /* HindiLabel.swift */; };
+		273396CB517D7DC353F8C74A /* HintService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 983E67AF40AF6BDEBABB6481 /* HintService.swift */; };
 		279968CB14557C2DBAC7B554 /* ActivityContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 049CE09B96AA282D4B8B082D /* ActivityContent.swift */; };
 		27A893E8E4F8CA49F6F241C9 /* CourseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEC8919F699732B0D263FAFD /* CourseListView.swift */; };
 		2A94474E8AD69E94D78EE553 /* Activity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C0768654C2DFA46B4080C8D /* Activity.swift */; };
@@ -30,6 +31,7 @@
 		3A6594480E8B62816303BDF7 /* Route.swift in Sources */ = {isa = PBXBuildFile; fileRef = 722D3B8AEBFCF023E47CDB98 /* Route.swift */; };
 		3A7479BD7F5F818FB2814040 /* ReviewCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AB870966FFE7B9FD54FC274 /* ReviewCardView.swift */; };
 		3D3A53167F6E821BB712147C /* ModuleProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A050A930428E8651C63D3C /* ModuleProgress.swift */; };
+		3EB0454EA5CDA22B98CB07D1 /* ConversationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01450A976CD933EB7A99CE23 /* ConversationManager.swift */; };
 		4145723A324D11BE07D9F6BB /* TranslateHEActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D5A723273CCF1FFED064B85 /* TranslateHEActivityView.swift */; };
 		41FBCA6E97386D321AD34EEF /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1F917AEDD86EFEE16B47517 /* SplashView.swift */; };
 		434BD3021B4F520AD371DFC6 /* ActivityScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED3864AFB8FBB0AA190CF3BF /* ActivityScore.swift */; };
@@ -47,7 +49,9 @@
 		77C20DE48C85325508A8E5B2 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0950A4DB7E20E5F61F3871B8 /* HomeViewModel.swift */; };
 		7B9C6B685C36F8ACA426949F /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4CFDDC13417B4FFAF2ACC2F /* HomeView.swift */; };
 		7F8A64C46ED978487C160390 /* TranslateEHActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D66B613DD6B2A0C85B895719 /* TranslateEHActivityView.swift */; };
+		80D624F4D23D72101E240015 /* ConversationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5FE9AA6F4B990FC7C87C0F4 /* ConversationView.swift */; };
 		813FDE43E28FBB7B83AC357D /* FeedbackOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0777C72FC7666A8FF4EE4CBC /* FeedbackOverlay.swift */; };
+		85C8E1CC55201FC4D3EEC682 /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9384196C2FCDF84AAEE74678 /* GeminiService.swift */; };
 		890FEA7182E28358D9FDAB8D /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63948808757D1313F13BF84E /* AudioPlayer.swift */; };
 		89A3754984C925088163E108 /* AudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D780169516468DDB2D3BD8C /* AudioRecorder.swift */; };
 		8A2481FD91D9726C721F57FE /* StreakBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 563C6F6BE949F7650FBECA7F /* StreakBadgeView.swift */; };
@@ -65,6 +69,7 @@
 		A4E9A7F28A33ED67705D2D7D /* ListenRepeatActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 535117742358D5A2F8144309 /* ListenRepeatActivityView.swift */; };
 		AC81601076856412023F5C92 /* vocabulary_a1.json in Resources */ = {isa = PBXBuildFile; fileRef = BF9F1919DAF4E860A404135D /* vocabulary_a1.json */; };
 		B13E39F96F875B3CA8A6F21B /* SRSEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8250278AE56690C3618B5B /* SRSEngine.swift */; };
+		B1A5A33DD2F557531BE7B1D9 /* GrammarCorrectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D044C855B433E2121BA58C56 /* GrammarCorrectionService.swift */; };
 		B66B9629FD1A8D8B58EC295C /* LessonPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64BAE44DE3B56FAE6980A15F /* LessonPlayerView.swift */; };
 		B8B970A8CC55B895BF92035E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17AB906A992F8449E8833299 /* Theme.swift */; };
 		BA00CFD94EEF3A997AB7285A /* AudioPlayButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F865154075BEED052591B74B /* AudioPlayButton.swift */; };
@@ -108,6 +113,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		01450A976CD933EB7A99CE23 /* ConversationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationManager.swift; sourceTree = "<group>"; };
 		01CD57073F86FB153DB07B11 /* ModuleCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleCardView.swift; sourceTree = "<group>"; };
 		049CE09B96AA282D4B8B082D /* ActivityContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityContent.swift; sourceTree = "<group>"; };
 		04F3EE21AA5CE80E5823B7F6 /* HindiLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HindiLabel.swift; sourceTree = "<group>"; };
@@ -164,6 +170,8 @@
 		8E06874223343A76FB623A31 /* CourseProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseProgress.swift; sourceTree = "<group>"; };
 		8F8B5271FADB2F08B57103D4 /* SRSConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRSConfig.swift; sourceTree = "<group>"; };
 		9051B2722349D6E21EC99830 /* AngreziTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AngreziTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9384196C2FCDF84AAEE74678 /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		983E67AF40AF6BDEBABB6481 /* HintService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintService.swift; sourceTree = "<group>"; };
 		989F6859212B7DC794B0C265 /* LessonSequencer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonSequencer.swift; sourceTree = "<group>"; };
 		98EF2AAF21E7BF01736C5DCA /* TabRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabRoute.swift; sourceTree = "<group>"; };
 		9930A7D3CB4EB63606C35CC1 /* LessonListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonListViewModel.swift; sourceTree = "<group>"; };
@@ -183,12 +191,14 @@
 		C7F249EFD3C078231E8053EF /* LessonProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonProgress.swift; sourceTree = "<group>"; };
 		C843D6245C34A703AE86DFFA /* LessonIntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonIntroView.swift; sourceTree = "<group>"; };
 		CC5AB50CB3681E7221813509 /* ContinueLessonCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinueLessonCard.swift; sourceTree = "<group>"; };
+		D044C855B433E2121BA58C56 /* GrammarCorrectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrammarCorrectionService.swift; sourceTree = "<group>"; };
 		D203ABF6D1EAEC9F87EE3BB6 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
 		D66B613DD6B2A0C85B895719 /* TranslateEHActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslateEHActivityView.swift; sourceTree = "<group>"; };
 		D8B092B7189BBCF728059693 /* CourseListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseListViewModel.swift; sourceTree = "<group>"; };
 		DC286B2E38649C97FAB94DA0 /* LessonListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonListView.swift; sourceTree = "<group>"; };
 		E20E1A2C47F75891BD4E44E2 /* AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioService.swift; sourceTree = "<group>"; };
 		E4CFDDC13417B4FFAF2ACC2F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		E5FE9AA6F4B990FC7C87C0F4 /* ConversationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationView.swift; sourceTree = "<group>"; };
 		E82381628A5565389C6DD695 /* ActivityTypeRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityTypeRegistry.swift; sourceTree = "<group>"; };
 		E82C817FC36478E8C88B9953 /* ModuleListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleListView.swift; sourceTree = "<group>"; };
 		E8B82FF89DE56C45E782E13E /* SpellingActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellingActivityView.swift; sourceTree = "<group>"; };
@@ -399,6 +409,7 @@
 		A2B0101E60F329A30F7B1A89 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				C8929145DEC199515F119941 /* AI */,
 				1706545BFE122314EA5088A6 /* Audio */,
 				B0278941B45FB41D6617A414 /* Content */,
 				12FC32402DD2F44859EE1AE5 /* Progress */,
@@ -446,6 +457,25 @@
 			path = Home;
 			sourceTree = "<group>";
 		};
+		C0F71A93C46958B5FB67188D /* Conversation */ = {
+			isa = PBXGroup;
+			children = (
+				E5FE9AA6F4B990FC7C87C0F4 /* ConversationView.swift */,
+			);
+			path = Conversation;
+			sourceTree = "<group>";
+		};
+		C8929145DEC199515F119941 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				01450A976CD933EB7A99CE23 /* ConversationManager.swift */,
+				9384196C2FCDF84AAEE74678 /* GeminiService.swift */,
+				D044C855B433E2121BA58C56 /* GrammarCorrectionService.swift */,
+				983E67AF40AF6BDEBABB6481 /* HintService.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
 		D45F30ACFC7C88E0FBCBA6AC /* grammar */ = {
 			isa = PBXGroup;
 			children = (
@@ -486,6 +516,7 @@
 				819FA97BDF8A1DECA845DC46 /* Activities */,
 				DEE97C707E191A81F6E20B79 /* App */,
 				94A0881748C970B337662D4C /* Components */,
+				C0F71A93C46958B5FB67188D /* Conversation */,
 				80D6396A8E04433BE5BC6F8F /* Course */,
 				B88356860FA6F7E195CD91E4 /* Home */,
 				9AC96B00C9AB8BF07A8762A2 /* Lesson */,
@@ -641,6 +672,8 @@
 				0E09D3D2C3A52317FEB2B010 /* ContentLoader.swift in Sources */,
 				07BE627867C1CD90FD7BFC4D /* ContentService.swift in Sources */,
 				E2BCE4988150384D8AC45456 /* ContinueLessonCard.swift in Sources */,
+				3EB0454EA5CDA22B98CB07D1 /* ConversationManager.swift in Sources */,
+				80D624F4D23D72101E240015 /* ConversationView.swift in Sources */,
 				F5426FF2AD1A3FF5402835D5 /* Course.swift in Sources */,
 				F985EA2E61ECF32E913B7906 /* CourseCardView.swift in Sources */,
 				27A893E8E4F8CA49F6F241C9 /* CourseListView.swift in Sources */,
@@ -652,8 +685,11 @@
 				E6AEE5C817FE67FBA894E8B8 /* DialogueActivityView.swift in Sources */,
 				813FDE43E28FBB7B83AC357D /* FeedbackOverlay.swift in Sources */,
 				06030BF333014ED26B941DB1 /* FillBlankActivityView.swift in Sources */,
+				85C8E1CC55201FC4D3EEC682 /* GeminiService.swift in Sources */,
+				B1A5A33DD2F557531BE7B1D9 /* GrammarCorrectionService.swift in Sources */,
 				0EA8A261F14A96F5CEA5F092 /* GrammarRule.swift in Sources */,
 				22179AA17F89877587A3CBCF /* HindiLabel.swift in Sources */,
+				273396CB517D7DC353F8C74A /* HintService.swift in Sources */,
 				7B9C6B685C36F8ACA426949F /* HomeView.swift in Sources */,
 				77C20DE48C85325508A8E5B2 /* HomeViewModel.swift in Sources */,
 				58074DA74FEAFDE6CB624784 /* LargeButton.swift in Sources */,
