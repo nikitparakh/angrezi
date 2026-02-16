@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__xcodebuildmcp__*",
+      "Read",
+      "Write",
+      "Edit",
+      "Bash(git *)",
+      "Bash(swift *)",
+      "Bash(xcodegen *)",
+      "WebFetch"
+    ],
+    "deny": [
+      "Read(.env*)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}
