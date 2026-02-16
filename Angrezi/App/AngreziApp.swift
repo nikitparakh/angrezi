@@ -5,12 +5,14 @@ import SwiftData
 struct AngreziApp: App {
     @State private var contentService = ContentService()
     @State private var router = AppRouter()
+    @State private var audioService = AudioService()
 
     var body: some Scene {
         WindowGroup {
             ServiceBootstrapView()
                 .environment(contentService)
                 .environment(router)
+                .environment(audioService)
                 .onAppear {
                     contentService.loadAllContent()
                 }

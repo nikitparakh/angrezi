@@ -4,9 +4,12 @@ struct ListenRepeatActivityView: View {
     let activity: Activity
     let onComplete: (ActivityScore) -> Void
 
+    @Environment(AudioService.self) private var audioService
     @State private var hasListened = false
     @State private var isRecording = false
     @State private var showResult = false
+    @State private var transcript = ""
+    @State private var confidence: Double = 0
 
     private var displayText: String {
         activity.content.displayText ?? activity.content.question ?? ""
@@ -26,9 +29,12 @@ struct ListenRepeatActivityView: View {
 
             Spacer()
 
-            // Audio play button
-            AudioPlayButton(audioFile: activity.content.audioUrl ?? activity.content.audio, size: 80)
-                .onTapGesture { hasListened = true }
+            // Audio play button - uses TTS fallback if no bundled audio
+            AudioPlayButton(
+                audioFile: activity.content.audioUrl ?? activity.content.audio,
+                englishText: displayText,
+                size: 80
+            )
 
             Text("सुनने के लिए टैप करें")
                 .font(Theme.Typography.caption)
@@ -58,33 +64,93 @@ struct ListenRepeatActivityView: View {
             Spacer()
 
             if showResult {
-                ResultBanner()
+                STTResultBanner(
+                    transcript: transcript,
+                    confidence: confidence,
+                    expectedText: displayText
+                )
             }
 
-            // Record button (placeholder)
+            // Record button
             RecordButton(isRecording: isRecording) {
                 guard !showResult else { return }
-                simulateRecording()
+                toggleRecording()
             }
         }
         .padding(Theme.Spacing.md)
         .background(Theme.Colors.background.ignoresSafeArea())
     }
 
-    private func simulateRecording() {
-        isRecording = true
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+    private func toggleRecording() {
+        if isRecording {
+            // Stop recording
+            let result = audioService.stopListening()
             isRecording = false
+            transcript = result.transcript
+            confidence = result.confidence
+
             withAnimation { showResult = true }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+
+            // If Deepgram isn't configured, simulate success
+            if AppConfig.deepgramAPIKey.isEmpty {
+                transcript = displayText
+                confidence = 0.85
+            }
+
+            let isCorrect = confidence >= 0.6 || AppConfig.deepgramAPIKey.isEmpty
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
                 onComplete(ActivityScore(
-                    isCorrect: true,
-                    pointsEarned: activity.points,
+                    isCorrect: isCorrect,
+                    pointsEarned: isCorrect ? activity.points : Int(Double(activity.points) * confidence),
                     maxPoints: activity.points,
-                    feedback: activity.feedback?.correct?.displayHindi ?? "बहुत अच्छा उच्चारण!"
+                    feedback: isCorrect
+                        ? (activity.feedback?.correct?.displayHindi ?? "बहुत अच्छा उच्चारण!")
+                        : (activity.feedback?.incorrect?.displayHindi ?? "फिर से कोशिश करें")
                 ))
             }
+        } else {
+            // Start recording
+            Task {
+                let granted = await audioService.startListening()
+                if granted {
+                    isRecording = true
+                }
+            }
         }
+    }
+}
+
+// MARK: - STT Result Banner
+
+private struct STTResultBanner: View {
+    let transcript: String
+    let confidence: Double
+    let expectedText: String
+
+    private var isGood: Bool { confidence >= 0.6 }
+
+    var body: some View {
+        VStack(spacing: Theme.Spacing.sm) {
+            HStack(spacing: Theme.Spacing.sm) {
+                Image(systemName: isGood ? "checkmark.circle.fill" : "arrow.counterclockwise.circle.fill")
+                    .foregroundStyle(isGood ? Theme.Colors.success : Theme.Colors.warning)
+                Text(isGood ? "बहुत अच्छा! (Great!)" : "फिर से कोशिश करें (Try again)")
+                    .font(Theme.Typography.headline)
+                    .foregroundStyle(isGood ? Theme.Colors.success : Theme.Colors.warning)
+            }
+
+            if !transcript.isEmpty {
+                Text("आपने कहा: \"\(transcript)\"")
+                    .font(Theme.Typography.caption)
+                    .foregroundStyle(Theme.Colors.textSecondary)
+            }
+        }
+        .padding(Theme.Spacing.md)
+        .frame(maxWidth: .infinity)
+        .background(
+            RoundedRectangle(cornerRadius: Theme.Layout.cornerRadius)
+                .fill((isGood ? Theme.Colors.success : Theme.Colors.warning).opacity(0.12))
+        )
     }
 }
 
@@ -111,25 +177,5 @@ struct RecordButton: View {
             )
         }
         .buttonStyle(.plain)
-    }
-}
-
-// MARK: - Result Banner
-
-private struct ResultBanner: View {
-    var body: some View {
-        HStack(spacing: Theme.Spacing.sm) {
-            Image(systemName: "checkmark.circle.fill")
-                .foregroundStyle(Theme.Colors.success)
-            Text("बहुत अच्छा! (Great!)")
-                .font(Theme.Typography.headline)
-                .foregroundStyle(Theme.Colors.success)
-        }
-        .padding(Theme.Spacing.md)
-        .frame(maxWidth: .infinity)
-        .background(
-            RoundedRectangle(cornerRadius: Theme.Layout.cornerRadius)
-                .fill(Theme.Colors.success.opacity(0.12))
-        )
     }
 }

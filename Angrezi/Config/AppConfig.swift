@@ -6,7 +6,7 @@ enum AppConfig {
     static let deepgramAPIKey = ""
 
     // Feature Flags
-    static let isVoiceEnabled = false  // Phase 3
+    static let isVoiceEnabled = true
     static let isAIEnabled = false     // Phase 4
 
     // Content
