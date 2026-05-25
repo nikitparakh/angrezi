@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 63;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -139,7 +139,7 @@
 		17AB906A992F8449E8833299 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		1BF47B36616B6545A4DD7B31 /* Lesson.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lesson.swift; sourceTree = "<group>"; };
 		1D759BC1A86F5E3EE9F02C10 /* STTService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STTService.swift; sourceTree = "<group>"; };
-		1DF419B91D6D0EBD34708714 /* Angrezi.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Angrezi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DF419B91D6D0EBD34708714 /* Angrezi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Angrezi.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		26B7A6B2D9D25BF843AE63C7 /* CourseCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseCardView.swift; sourceTree = "<group>"; };
 		27CFB4B5FF6324EBA8E546F9 /* ContentCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentCache.swift; sourceTree = "<group>"; };
 		2A376448A8A2642883A45377 /* AngreziTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AngreziTests.swift; sourceTree = "<group>"; };
@@ -669,7 +669,6 @@
 			);
 			mainGroup = DAFE982AA982016CE47BDC0C;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -840,6 +839,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WWKV4DYQ55;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "अंग्रेज़ी";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -947,6 +947,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WWKV4DYQ55;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "अंग्रेज़ी";
 				LD_RUNPATH_SEARCH_PATHS = (

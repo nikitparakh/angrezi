@@ -30,7 +30,10 @@ final class GeminiService {
         error = nil
         defer { isLoading = false }
 
-        let url = URL(string: "\(baseURL)/models/\(model):generateContent?key=\(apiKey)")!
+        guard let url = URL(string: "\(baseURL)/models/\(model):generateContent?key=\(apiKey)") else {
+            error = "Invalid API URL"
+            return nil
+        }
 
         let contents: [[String: Any]] = [
             ["role": "user", "parts": [["text": prompt]]]
@@ -74,7 +77,10 @@ final class GeminiService {
         error = nil
         defer { isLoading = false }
 
-        let url = URL(string: "\(baseURL)/models/\(model):generateContent?key=\(apiKey)")!
+        guard let url = URL(string: "\(baseURL)/models/\(model):generateContent?key=\(apiKey)") else {
+            error = "Invalid API URL"
+            return nil
+        }
 
         let contents = messages.map { msg in
             ["role": msg.role, "parts": [["text": msg.text]]] as [String: Any]

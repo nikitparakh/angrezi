@@ -10,7 +10,7 @@ struct WordBuilderActivityView: View {
     @State private var isCorrect = false
 
     private var correctWord: String {
-        activity.content.correctWord ?? activity.content.correctSpelling ?? activity.content.answer ?? ""
+        activity.content.correctWord ?? activity.content.correctSpelling ?? activity.content.correctAnswerString ?? ""
     }
 
     private var scrambled: [String] {
@@ -21,7 +21,7 @@ struct WordBuilderActivityView: View {
         VStack(spacing: Theme.Spacing.lg) {
             InstructionHeader(text: activity.instructionHi)
 
-            if let hindi = activity.content.hindiEquivalent, !hindi.isEmpty {
+            if let hindi = activity.content.displayTextHi, !hindi.isEmpty {
                 Text(hindi)
                     .font(Theme.Typography.title2)
                     .foregroundStyle(Theme.Colors.primary)

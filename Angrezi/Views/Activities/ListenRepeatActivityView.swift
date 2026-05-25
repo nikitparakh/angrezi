@@ -12,15 +12,15 @@ struct ListenRepeatActivityView: View {
     @State private var confidence: Double = 0
 
     private var displayText: String {
-        activity.content.displayText ?? activity.content.question ?? ""
+        activity.content.displayTextEn ?? activity.content.audioText ?? ""
     }
 
     private var phonetic: String {
-        activity.content.phonetic ?? ""
+        activity.content.transliteration ?? activity.content.phoneticHint ?? ""
     }
 
     private var hindiText: String {
-        activity.content.hindiEquivalent ?? ""
+        activity.content.displayTextHi ?? ""
     }
 
     var body: some View {

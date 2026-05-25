@@ -10,11 +10,11 @@ struct SentenceOrderActivityView: View {
     @State private var isCorrect = false
 
     private var correctOrder: [String] {
-        activity.content.correctOrder ?? activity.content.words ?? []
+        activity.content.correctOrder ?? activity.content.jumbledWords ?? []
     }
 
     private var hindiTranslation: String {
-        activity.content.hindiTranslation ?? ""
+        activity.content.correctSentenceHi ?? ""
     }
 
     var body: some View {
@@ -61,7 +61,7 @@ struct SentenceOrderActivityView: View {
         .padding(Theme.Spacing.md)
         .background(Theme.Colors.background.ignoresSafeArea())
         .onAppear {
-            availableWords = (activity.content.words ?? correctOrder).shuffled()
+            availableWords = (activity.content.jumbledWords ?? correctOrder).shuffled()
         }
     }
 

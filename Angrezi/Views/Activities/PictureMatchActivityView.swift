@@ -67,11 +67,27 @@ struct PictureMatchActivityView: View {
             hasChecked = true
             matchedIndices = selectedIndices
         }
-        let feedback = activity.feedback?.correct?.displayHindi ?? "अच्छा काम!"
+
+        // Validate: check if selected items match the correct ones
+        let correctIndices: Set<Int>
+        if let indices = activity.content.correctItemIndices {
+            correctIndices = Set(indices)
+        } else {
+            // Fallback: items with isCorrect flag
+            correctIndices = Set(items.enumerated().compactMap { index, item in
+                item.isCorrect == true ? index : nil
+            })
+        }
+
+        let isCorrect = !correctIndices.isEmpty ? selectedIndices == correctIndices : true
+        let earned = isCorrect ? activity.points : 0
+        let feedback = isCorrect
+            ? (activity.feedback?.correct?.displayHindi ?? "अच्छा काम!")
+            : (activity.feedback?.incorrect?.displayHindi ?? "फिर से कोशिश करें")
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
             onComplete(ActivityScore(
-                isCorrect: true,
-                pointsEarned: activity.points,
+                isCorrect: isCorrect,
+                pointsEarned: earned,
                 maxPoints: activity.points,
                 feedback: feedback
             ))

@@ -64,10 +64,26 @@
                 "question_en": "What does 'Goodbye' mean?",
                 "question_hi": "'Goodbye' का क्या मतलब है?",
                 "options": [
-                  { "id": "a", "text_en": "Hello", "text_hi": "नमस्ते" },
-                  { "id": "b", "text_en": "Goodbye", "text_hi": "अलविदा" },
-                  { "id": "c", "text_en": "Thank you", "text_hi": "धन्यवाद" },
-                  { "id": "d", "text_en": "Sorry", "text_hi": "माफ़ कीजिए" }
+                  {
+                    "id": "a",
+                    "text_en": "Hello",
+                    "text_hi": "नमस्ते"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "Goodbye",
+                    "text_hi": "अलविदा"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Thank you",
+                    "text_hi": "धन्यवाद"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Sorry",
+                    "text_hi": "माफ़ कीजिए"
+                  }
                 ],
                 "correct_option_id": "b"
               }
@@ -80,10 +96,22 @@
               "points": 10,
               "content": {
                 "pairs": [
-                  { "left_en": "Hello", "right_hi": "नमस्ते" },
-                  { "left_en": "Good morning", "right_hi": "सुप्रभात" },
-                  { "left_en": "Good night", "right_hi": "शुभ रात्रि" },
-                  { "left_en": "Bye", "right_hi": "अलविदा" }
+                  {
+                    "left_en": "Hello",
+                    "right_hi": "नमस्ते"
+                  },
+                  {
+                    "left_en": "Good morning",
+                    "right_hi": "सुप्रभात"
+                  },
+                  {
+                    "left_en": "Good night",
+                    "right_hi": "शुभ रात्रि"
+                  },
+                  {
+                    "left_en": "Bye",
+                    "right_hi": "अलविदा"
+                  }
                 ]
               }
             },
@@ -95,7 +123,11 @@
               "points": 5,
               "content": {
                 "source_text_en": "Hi",
-                "acceptable_answers_hi": ["नमस्ते", "हाय", "हैलो"],
+                "acceptable_answers_hi": [
+                  "नमस्ते",
+                  "हाय",
+                  "हैलो"
+                ],
                 "hint_hi": "यह 'Hello' का छोटा रूप है।"
               }
             },
@@ -111,6 +143,75 @@
                 "correct_answer": false,
                 "explanation_en": "'Good night' is used when saying goodbye at night or before sleeping.",
                 "explanation_hi": "'Good night' का उपयोग रात को अलविदा कहते समय या सोने से पहले होता है।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_01_07",
+              "type": "spelling",
+              "instruction_en": "Listen to the word and type the correct spelling.",
+              "instruction_hi": "शब्द सुनें और सही स्पेलिंग टाइप करें।",
+              "points": 5,
+              "content": {
+                "audio_text": "Hello",
+                "display_text_en": "Hello",
+                "display_text_hi": "नमस्ते",
+                "transliteration": "heh-LOW",
+                "phonetic_hint": "हेलो",
+                "correct_answer": "Hello"
+              }
+            },
+            {
+              "id": "act_a1_01_01_01_08",
+              "type": "dialogue",
+              "instruction_en": "Read through this conversation at a shop.",
+              "instruction_hi": "दुकान पर इस बातचीत को पढ़ें।",
+              "points": 10,
+              "content": {
+                "user_role": "you",
+                "turns": [
+                  {
+                    "turn_number": 1,
+                    "character_id": "shopkeeper",
+                    "text_en": "Hello! Good morning.",
+                    "text_hi": "नमस्ते! सुप्रभात।",
+                    "transliteration": "heh-LOW! gud MOR-ning"
+                  },
+                  {
+                    "turn_number": 2,
+                    "character_id": "you",
+                    "text_en": "Good morning!",
+                    "text_hi": "सुप्रभात!",
+                    "transliteration": "gud MOR-ning"
+                  },
+                  {
+                    "turn_number": 3,
+                    "character_id": "shopkeeper",
+                    "text_en": "How are you?",
+                    "text_hi": "आप कैसे हैं?",
+                    "transliteration": "hau aar yoo"
+                  },
+                  {
+                    "turn_number": 4,
+                    "character_id": "you",
+                    "text_en": "I am fine, thank you.",
+                    "text_hi": "मैं ठीक हूँ, धन्यवाद।",
+                    "transliteration": "ai em fain, thaenk yoo"
+                  },
+                  {
+                    "turn_number": 5,
+                    "character_id": "shopkeeper",
+                    "text_en": "Goodbye! Have a nice day.",
+                    "text_hi": "अलविदा! आपका दिन शुभ हो।",
+                    "transliteration": "gud-BAI! haev a nais dei"
+                  },
+                  {
+                    "turn_number": 6,
+                    "character_id": "you",
+                    "text_en": "Goodbye!",
+                    "text_hi": "अलविदा!",
+                    "transliteration": "gud-BAI"
+                  }
+                ]
               }
             }
           ]
@@ -163,7 +264,9 @@
                 "sentence_template_en": "My ___ is Rahul.",
                 "sentence_template_hi": "मेरा ___ राहुल है।",
                 "correct_answer": "name",
-                "acceptable_answers": ["name"],
+                "acceptable_answers": [
+                  "name"
+                ],
                 "hint_en": "Think about what you call yourself.",
                 "hint_hi": "सोचिए कि आप खुद को क्या कहते हैं।"
               }
@@ -178,10 +281,26 @@
                 "question_en": "Someone says: 'Nice to meet you.' What do you say?",
                 "question_hi": "कोई कहता है: 'Nice to meet you.' आप क्या कहेंगे?",
                 "options": [
-                  { "id": "a", "text_en": "Nice to meet you too.", "text_hi": "आपसे मिलकर भी खुशी हुई।" },
-                  { "id": "b", "text_en": "Goodbye.", "text_hi": "अलविदा।" },
-                  { "id": "c", "text_en": "Good night.", "text_hi": "शुभ रात्रि।" },
-                  { "id": "d", "text_en": "Thank you sorry.", "text_hi": "धन्यवाद माफ़ कीजिए।" }
+                  {
+                    "id": "a",
+                    "text_en": "Nice to meet you too.",
+                    "text_hi": "आपसे मिलकर भी खुशी हुई।"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "Goodbye.",
+                    "text_hi": "अलविदा।"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Good night.",
+                    "text_hi": "शुभ रात्रि।"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Thank you sorry.",
+                    "text_hi": "धन्यवाद माफ़ कीजिए।"
+                  }
                 ],
                 "correct_option_id": "a"
               }
@@ -193,8 +312,18 @@
               "instruction_hi": "शब्दों को सही क्रम में लगाकर वाक्य बनाएं।",
               "points": 10,
               "content": {
-                "jumbled_words": ["name", "is", "My", "Amit"],
-                "correct_order": ["My", "name", "is", "Amit"],
+                "jumbled_words": [
+                  "name",
+                  "is",
+                  "My",
+                  "Amit"
+                ],
+                "correct_order": [
+                  "My",
+                  "name",
+                  "is",
+                  "Amit"
+                ],
                 "correct_sentence_en": "My name is Amit.",
                 "correct_sentence_hi": "मेरा नाम अमित है।"
               }
@@ -207,8 +336,41 @@
               "points": 10,
               "content": {
                 "source_text_hi": "आपका नाम क्या है?",
-                "acceptable_answers_en": ["What is your name?", "What is your name"],
+                "acceptable_answers_en": [
+                  "What is your name?",
+                  "What is your name"
+                ],
                 "hint_en": "Ask about someone's name."
+              }
+            },
+            {
+              "id": "act_a1_01_01_02_07",
+              "type": "word_builder",
+              "instruction_en": "Arrange the letters to build the word.",
+              "instruction_hi": "अक्षरों को सही क्रम में लगाकर शब्द बनाएं।",
+              "points": 10,
+              "content": {
+                "display_text_hi": "नाम",
+                "correct_word": "name",
+                "scrambled_letters": [
+                  "a",
+                  "n",
+                  "m",
+                  "e"
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_02_08",
+              "type": "voice_compare",
+              "instruction_en": "Listen to the sentence, then say it yourself.",
+              "instruction_hi": "वाक्य सुनें, फिर खुद बोलें।",
+              "points": 10,
+              "content": {
+                "display_text_en": "My name is Priya.",
+                "display_text_hi": "मेरा नाम प्रिया है।",
+                "transliteration": "mai neim iz Priya",
+                "phonetic_hint": "माय नेम इज़ प्रिया"
               }
             }
           ]
@@ -261,10 +423,26 @@
                 "question_en": "How do you reply to 'How are you?'",
                 "question_hi": "'How are you?' का जवाब कैसे दें?",
                 "options": [
-                  { "id": "a", "text_en": "I am fine, thank you.", "text_hi": "मैं ठीक हूँ, धन्यवाद।" },
-                  { "id": "b", "text_en": "My name is Ravi.", "text_hi": "मेरा नाम रवि है।" },
-                  { "id": "c", "text_en": "Good night.", "text_hi": "शुभ रात्रि।" },
-                  { "id": "d", "text_en": "Red and blue.", "text_hi": "लाल और नीला।" }
+                  {
+                    "id": "a",
+                    "text_en": "I am fine, thank you.",
+                    "text_hi": "मैं ठीक हूँ, धन्यवाद।"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "My name is Ravi.",
+                    "text_hi": "मेरा नाम रवि है।"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Good night.",
+                    "text_hi": "शुभ रात्रि।"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Red and blue.",
+                    "text_hi": "लाल और नीला।"
+                  }
                 ],
                 "correct_option_id": "a"
               }
@@ -279,7 +457,11 @@
                 "sentence_template_en": "I am ___, thank you.",
                 "sentence_template_hi": "मैं ___ हूँ, धन्यवाद।",
                 "correct_answer": "fine",
-                "acceptable_answers": ["fine", "good", "well"],
+                "acceptable_answers": [
+                  "fine",
+                  "good",
+                  "well"
+                ],
                 "hint_en": "A word that means you are okay.",
                 "hint_hi": "एक शब्द जिसका मतलब है कि आप ठीक हैं।"
               }
@@ -291,8 +473,16 @@
               "instruction_hi": "शब्दों को सही क्रम में लगाकर सवाल बनाएं।",
               "points": 10,
               "content": {
-                "jumbled_words": ["are", "How", "you"],
-                "correct_order": ["How", "are", "you"],
+                "jumbled_words": [
+                  "are",
+                  "How",
+                  "you"
+                ],
+                "correct_order": [
+                  "How",
+                  "are",
+                  "you"
+                ],
                 "correct_sentence_en": "How are you?",
                 "correct_sentence_hi": "आप कैसे हैं?"
               }
@@ -305,8 +495,58 @@
               "points": 5,
               "content": {
                 "source_text_en": "Thank you",
-                "acceptable_answers_hi": ["धन्यवाद", "शुक्रिया"],
+                "acceptable_answers_hi": [
+                  "धन्यवाद",
+                  "शुक्रिया"
+                ],
                 "hint_hi": "किसी को आभार प्रकट करने के लिए।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_03_07",
+              "type": "listen_choose",
+              "instruction_en": "Listen to the audio and choose what you heard.",
+              "instruction_hi": "ऑडियो सुनें और जो सुना वो चुनें।",
+              "points": 5,
+              "content": {
+                "audio_text": "I am fine, thank you.",
+                "display_text_en": "I am fine, thank you.",
+                "options": [
+                  {
+                    "id": "a",
+                    "text_en": "I am fine, thank you.",
+                    "text_hi": "मैं ठीक हूँ, धन्यवाद।"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "My name is Ravi.",
+                    "text_hi": "मेरा नाम रवि है।"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Good night.",
+                    "text_hi": "शुभ रात्रि।"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "I am sorry.",
+                    "text_hi": "मुझे माफ़ कीजिए।"
+                  }
+                ],
+                "correct_option_id": "a"
+              }
+            },
+            {
+              "id": "act_a1_01_01_03_08",
+              "type": "voice_compare",
+              "instruction_en": "Listen and then say the question yourself.",
+              "instruction_hi": "सुनें और फिर खुद सवाल बोलें।",
+              "points": 10,
+              "content": {
+                "display_text_en": "How are you?",
+                "display_text_hi": "आप कैसे हैं?",
+                "transliteration": "hau aar yoo",
+                "phonetic_hint": "हाउ आर यू"
               }
             }
           ]
@@ -357,11 +597,26 @@
               "points": 10,
               "content": {
                 "pairs": [
-                  { "left_en": "Yes", "right_hi": "हाँ" },
-                  { "left_en": "No", "right_hi": "नहीं" },
-                  { "left_en": "Please", "right_hi": "कृपया" },
-                  { "left_en": "Sorry", "right_hi": "माफ़ कीजिए" },
-                  { "left_en": "Thank you", "right_hi": "धन्यवाद" }
+                  {
+                    "left_en": "Yes",
+                    "right_hi": "हाँ"
+                  },
+                  {
+                    "left_en": "No",
+                    "right_hi": "नहीं"
+                  },
+                  {
+                    "left_en": "Please",
+                    "right_hi": "कृपया"
+                  },
+                  {
+                    "left_en": "Sorry",
+                    "right_hi": "माफ़ कीजिए"
+                  },
+                  {
+                    "left_en": "Thank you",
+                    "right_hi": "धन्यवाद"
+                  }
                 ]
               }
             },
@@ -375,10 +630,26 @@
                 "question_en": "You accidentally step on someone's foot. What do you say?",
                 "question_hi": "आपका पैर गलती से किसी के पैर पर पड़ गया। आप क्या कहेंगे?",
                 "options": [
-                  { "id": "a", "text_en": "Yes", "text_hi": "हाँ" },
-                  { "id": "b", "text_en": "No", "text_hi": "नहीं" },
-                  { "id": "c", "text_en": "Sorry", "text_hi": "माफ़ कीजिए" },
-                  { "id": "d", "text_en": "Goodbye", "text_hi": "अलविदा" }
+                  {
+                    "id": "a",
+                    "text_en": "Yes",
+                    "text_hi": "हाँ"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "No",
+                    "text_hi": "नहीं"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Sorry",
+                    "text_hi": "माफ़ कीजिए"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Goodbye",
+                    "text_hi": "अलविदा"
+                  }
                 ],
                 "correct_option_id": "c"
               }
@@ -405,8 +676,60 @@
               "points": 5,
               "content": {
                 "source_text_hi": "धन्यवाद",
-                "acceptable_answers_en": ["Thank you", "Thanks"],
+                "acceptable_answers_en": [
+                  "Thank you",
+                  "Thanks"
+                ],
                 "hint_en": "You say this to show gratitude."
+              }
+            },
+            {
+              "id": "act_a1_01_01_04_07",
+              "type": "listen_choose",
+              "instruction_en": "Listen to the word and choose the correct one.",
+              "instruction_hi": "शब्द सुनें और सही विकल्प चुनें।",
+              "points": 5,
+              "content": {
+                "audio_text": "Please",
+                "display_text_en": "Please",
+                "options": [
+                  {
+                    "id": "a",
+                    "text_en": "Sorry",
+                    "text_hi": "माफ़ कीजिए"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "Please",
+                    "text_hi": "कृपया"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Yes",
+                    "text_hi": "हाँ"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Goodbye",
+                    "text_hi": "अलविदा"
+                  }
+                ],
+                "correct_option_id": "b"
+              }
+            },
+            {
+              "id": "act_a1_01_01_04_08",
+              "type": "spelling",
+              "instruction_en": "Listen and type the correct spelling.",
+              "instruction_hi": "सुनें और सही स्पेलिंग टाइप करें।",
+              "points": 5,
+              "content": {
+                "audio_text": "Please",
+                "display_text_en": "Please",
+                "display_text_hi": "कृपया",
+                "transliteration": "pleez",
+                "phonetic_hint": "प्लीज़",
+                "correct_answer": "Please"
               }
             }
           ]
@@ -457,11 +780,26 @@
               "points": 10,
               "content": {
                 "pairs": [
-                  { "left_en": "One", "right_hi": "एक" },
-                  { "left_en": "Three", "right_hi": "तीन" },
-                  { "left_en": "Five", "right_hi": "पाँच" },
-                  { "left_en": "Seven", "right_hi": "सात" },
-                  { "left_en": "Ten", "right_hi": "दस" }
+                  {
+                    "left_en": "One",
+                    "right_hi": "एक"
+                  },
+                  {
+                    "left_en": "Three",
+                    "right_hi": "तीन"
+                  },
+                  {
+                    "left_en": "Five",
+                    "right_hi": "पाँच"
+                  },
+                  {
+                    "left_en": "Seven",
+                    "right_hi": "सात"
+                  },
+                  {
+                    "left_en": "Ten",
+                    "right_hi": "दस"
+                  }
                 ]
               }
             },
@@ -475,10 +813,26 @@
                 "question_en": "What comes after seven?",
                 "question_hi": "सात के बाद क्या आता है?",
                 "options": [
-                  { "id": "a", "text_en": "Six", "text_hi": "छह" },
-                  { "id": "b", "text_en": "Eight", "text_hi": "आठ" },
-                  { "id": "c", "text_en": "Nine", "text_hi": "नौ" },
-                  { "id": "d", "text_en": "Five", "text_hi": "पाँच" }
+                  {
+                    "id": "a",
+                    "text_en": "Six",
+                    "text_hi": "छह"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "Eight",
+                    "text_hi": "आठ"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Nine",
+                    "text_hi": "नौ"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Five",
+                    "text_hi": "पाँच"
+                  }
                 ],
                 "correct_option_id": "b"
               }
@@ -493,7 +847,10 @@
                 "sentence_template_en": "One, two, ___, four, five.",
                 "sentence_template_hi": "वन, टू, ___, फ़ोर, फ़ाइव।",
                 "correct_answer": "three",
-                "acceptable_answers": ["three", "Three"],
+                "acceptable_answers": [
+                  "three",
+                  "Three"
+                ],
                 "hint_en": "The number between two and four.",
                 "hint_hi": "दो और चार के बीच की संख्या।"
               }
@@ -506,8 +863,44 @@
               "points": 5,
               "content": {
                 "source_text_hi": "नौ",
-                "acceptable_answers_en": ["Nine", "nine"],
+                "acceptable_answers_en": [
+                  "Nine",
+                  "nine"
+                ],
                 "hint_en": "The number before ten."
+              }
+            },
+            {
+              "id": "act_a1_01_01_05_07",
+              "type": "word_builder",
+              "instruction_en": "Arrange the letters to spell the number.",
+              "instruction_hi": "अक्षरों को सही क्रम में लगाकर संख्या का शब्द बनाएं।",
+              "points": 10,
+              "content": {
+                "display_text_hi": "सात",
+                "correct_word": "seven",
+                "scrambled_letters": [
+                  "e",
+                  "s",
+                  "n",
+                  "v",
+                  "e"
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_05_08",
+              "type": "spelling",
+              "instruction_en": "Listen and type the correct spelling of the number.",
+              "instruction_hi": "सुनें और संख्या की सही स्पेलिंग टाइप करें।",
+              "points": 5,
+              "content": {
+                "audio_text": "Eight",
+                "display_text_en": "Eight",
+                "display_text_hi": "आठ",
+                "transliteration": "eit",
+                "phonetic_hint": "एट",
+                "correct_answer": "Eight"
               }
             }
           ]
@@ -558,12 +951,30 @@
               "points": 10,
               "content": {
                 "pairs": [
-                  { "left_en": "Mother", "right_hi": "माँ" },
-                  { "left_en": "Father", "right_hi": "पिता" },
-                  { "left_en": "Son", "right_hi": "बेटा" },
-                  { "left_en": "Daughter", "right_hi": "बेटी" },
-                  { "left_en": "Husband", "right_hi": "पति" },
-                  { "left_en": "Wife", "right_hi": "पत्नी" }
+                  {
+                    "left_en": "Mother",
+                    "right_hi": "माँ"
+                  },
+                  {
+                    "left_en": "Father",
+                    "right_hi": "पिता"
+                  },
+                  {
+                    "left_en": "Son",
+                    "right_hi": "बेटा"
+                  },
+                  {
+                    "left_en": "Daughter",
+                    "right_hi": "बेटी"
+                  },
+                  {
+                    "left_en": "Husband",
+                    "right_hi": "पति"
+                  },
+                  {
+                    "left_en": "Wife",
+                    "right_hi": "पत्नी"
+                  }
                 ]
               }
             },
@@ -577,10 +988,26 @@
                 "question_en": "What is the English word for 'पत्नी'?",
                 "question_hi": "'पत्नी' को अंग्रेज़ी में क्या कहते हैं?",
                 "options": [
-                  { "id": "a", "text_en": "Husband", "text_hi": "पति" },
-                  { "id": "b", "text_en": "Wife", "text_hi": "पत्नी" },
-                  { "id": "c", "text_en": "Daughter", "text_hi": "बेटी" },
-                  { "id": "d", "text_en": "Mother", "text_hi": "माँ" }
+                  {
+                    "id": "a",
+                    "text_en": "Husband",
+                    "text_hi": "पति"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "Wife",
+                    "text_hi": "पत्नी"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Daughter",
+                    "text_hi": "बेटी"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Mother",
+                    "text_hi": "माँ"
+                  }
                 ],
                 "correct_option_id": "b"
               }
@@ -595,7 +1022,11 @@
                 "sentence_template_en": "She is my ___. She gave birth to me.",
                 "sentence_template_hi": "वह मेरी ___ हैं। उन्होंने मुझे जन्म दिया।",
                 "correct_answer": "mother",
-                "acceptable_answers": ["mother", "Mother", "mom"],
+                "acceptable_answers": [
+                  "mother",
+                  "Mother",
+                  "mom"
+                ],
                 "hint_en": "The woman who raised you.",
                 "hint_hi": "वह महिला जिसने आपको पाला।"
               }
@@ -608,8 +1039,60 @@
               "points": 5,
               "content": {
                 "source_text_en": "Father",
-                "acceptable_answers_hi": ["पिता", "पापा", "बाप"],
+                "acceptable_answers_hi": [
+                  "पिता",
+                  "पापा",
+                  "बाप"
+                ],
                 "hint_hi": "परिवार में पुरुष अभिभावक।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_06_07",
+              "type": "picture_match",
+              "instruction_en": "Select the pictures that show a 'Mother'.",
+              "instruction_hi": "'Mother' (माँ) दिखाने वाली तस्वीरें चुनें।",
+              "points": 10,
+              "content": {
+                "items": [
+                  {
+                    "word": "Mother (माँ)",
+                    "image": "person.fill",
+                    "is_correct": true
+                  },
+                  {
+                    "word": "Car (गाड़ी)",
+                    "image": "car.fill",
+                    "is_correct": false
+                  },
+                  {
+                    "word": "Book (किताब)",
+                    "image": "book.fill",
+                    "is_correct": false
+                  },
+                  {
+                    "word": "Mom (अम्मा)",
+                    "image": "figure.wave",
+                    "is_correct": true
+                  }
+                ],
+                "correct_item_indices": [
+                  0,
+                  3
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_06_08",
+              "type": "voice_compare",
+              "instruction_en": "Listen to the word and say it yourself.",
+              "instruction_hi": "शब्द सुनें और खुद बोलें।",
+              "points": 10,
+              "content": {
+                "display_text_en": "Mother",
+                "display_text_hi": "माँ",
+                "transliteration": "MUH-ther",
+                "phonetic_hint": "मदर"
               }
             }
           ]
@@ -660,12 +1143,30 @@
               "points": 10,
               "content": {
                 "pairs": [
-                  { "left_en": "Red", "right_hi": "लाल" },
-                  { "left_en": "Blue", "right_hi": "नीला" },
-                  { "left_en": "Green", "right_hi": "हरा" },
-                  { "left_en": "Yellow", "right_hi": "पीला" },
-                  { "left_en": "White", "right_hi": "सफ़ेद" },
-                  { "left_en": "Black", "right_hi": "काला" }
+                  {
+                    "left_en": "Red",
+                    "right_hi": "लाल"
+                  },
+                  {
+                    "left_en": "Blue",
+                    "right_hi": "नीला"
+                  },
+                  {
+                    "left_en": "Green",
+                    "right_hi": "हरा"
+                  },
+                  {
+                    "left_en": "Yellow",
+                    "right_hi": "पीला"
+                  },
+                  {
+                    "left_en": "White",
+                    "right_hi": "सफ़ेद"
+                  },
+                  {
+                    "left_en": "Black",
+                    "right_hi": "काला"
+                  }
                 ]
               }
             },
@@ -679,10 +1180,26 @@
                 "question_en": "What color is the sky?",
                 "question_hi": "आसमान किस रंग का होता है?",
                 "options": [
-                  { "id": "a", "text_en": "Red", "text_hi": "लाल" },
-                  { "id": "b", "text_en": "Green", "text_hi": "हरा" },
-                  { "id": "c", "text_en": "Blue", "text_hi": "नीला" },
-                  { "id": "d", "text_en": "Black", "text_hi": "काला" }
+                  {
+                    "id": "a",
+                    "text_en": "Red",
+                    "text_hi": "लाल"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "Green",
+                    "text_hi": "हरा"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Blue",
+                    "text_hi": "नीला"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Black",
+                    "text_hi": "काला"
+                  }
                 ],
                 "correct_option_id": "c"
               }
@@ -709,8 +1226,64 @@
               "points": 5,
               "content": {
                 "source_text_hi": "पीला",
-                "acceptable_answers_en": ["Yellow", "yellow"],
+                "acceptable_answers_en": [
+                  "Yellow",
+                  "yellow"
+                ],
                 "hint_en": "The color of a sunflower or turmeric (haldi)."
+              }
+            },
+            {
+              "id": "act_a1_01_01_07_07",
+              "type": "picture_match",
+              "instruction_en": "Select the items that are 'Red' (लाल).",
+              "instruction_hi": "'Red' (लाल) रंग की चीज़ें चुनें।",
+              "points": 10,
+              "content": {
+                "items": [
+                  {
+                    "word": "Apple (सेब)",
+                    "image": "apple.logo",
+                    "is_correct": true
+                  },
+                  {
+                    "word": "Sky (आसमान)",
+                    "image": "cloud.sun.fill",
+                    "is_correct": false
+                  },
+                  {
+                    "word": "Rose (गुलाब)",
+                    "image": "camera.macro",
+                    "is_correct": true
+                  },
+                  {
+                    "word": "Leaf (पत्ता)",
+                    "image": "leaf.fill",
+                    "is_correct": false
+                  }
+                ],
+                "correct_item_indices": [
+                  0,
+                  2
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_07_08",
+              "type": "word_builder",
+              "instruction_en": "Arrange the letters to spell the color.",
+              "instruction_hi": "अक्षरों को सही क्रम में लगाकर रंग का नाम बनाएं।",
+              "points": 10,
+              "content": {
+                "display_text_hi": "हरा",
+                "correct_word": "green",
+                "scrambled_letters": [
+                  "e",
+                  "g",
+                  "n",
+                  "r",
+                  "e"
+                ]
               }
             }
           ]
@@ -735,10 +1308,26 @@
                 "question_en": "It is 8:00 AM. What do you say?",
                 "question_hi": "सुबह 8 बजे हैं। आप क्या कहेंगे?",
                 "options": [
-                  { "id": "a", "text_en": "Good night", "text_hi": "शुभ रात्रि" },
-                  { "id": "b", "text_en": "Good morning", "text_hi": "सुप्रभात" },
-                  { "id": "c", "text_en": "Goodbye", "text_hi": "अलविदा" },
-                  { "id": "d", "text_en": "Sorry", "text_hi": "माफ़ कीजिए" }
+                  {
+                    "id": "a",
+                    "text_en": "Good night",
+                    "text_hi": "शुभ रात्रि"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "Good morning",
+                    "text_hi": "सुप्रभात"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Goodbye",
+                    "text_hi": "अलविदा"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Sorry",
+                    "text_hi": "माफ़ कीजिए"
+                  }
                 ],
                 "correct_option_id": "b"
               }
@@ -753,7 +1342,9 @@
                 "sentence_template_en": "Hello! My ___ is Sunita. Nice to meet you.",
                 "sentence_template_hi": "नमस्ते! मेरा ___ सुनीता है। आपसे मिलकर खुशी हुई।",
                 "correct_answer": "name",
-                "acceptable_answers": ["name"],
+                "acceptable_answers": [
+                  "name"
+                ],
                 "hint_en": "What you call yourself.",
                 "hint_hi": "जिससे आपको पहचाना जाता है।"
               }
@@ -766,11 +1357,26 @@
               "points": 10,
               "content": {
                 "pairs": [
-                  { "left_en": "Hello", "right_hi": "नमस्ते" },
-                  { "left_en": "Mother", "right_hi": "माँ" },
-                  { "left_en": "Red", "right_hi": "लाल" },
-                  { "left_en": "Five", "right_hi": "पाँच" },
-                  { "left_en": "Thank you", "right_hi": "धन्यवाद" }
+                  {
+                    "left_en": "Hello",
+                    "right_hi": "नमस्ते"
+                  },
+                  {
+                    "left_en": "Mother",
+                    "right_hi": "माँ"
+                  },
+                  {
+                    "left_en": "Red",
+                    "right_hi": "लाल"
+                  },
+                  {
+                    "left_en": "Five",
+                    "right_hi": "पाँच"
+                  },
+                  {
+                    "left_en": "Thank you",
+                    "right_hi": "धन्यवाद"
+                  }
                 ]
               }
             },
@@ -781,8 +1387,20 @@
               "instruction_hi": "शब्दों को सही क्रम में लगाकर वाक्य बनाएं।",
               "points": 10,
               "content": {
-                "jumbled_words": ["am", "I", "fine", "you", "thank"],
-                "correct_order": ["I", "am", "fine", "thank", "you"],
+                "jumbled_words": [
+                  "am",
+                  "I",
+                  "fine",
+                  "you",
+                  "thank"
+                ],
+                "correct_order": [
+                  "I",
+                  "am",
+                  "fine",
+                  "thank",
+                  "you"
+                ],
                 "correct_sentence_en": "I am fine, thank you.",
                 "correct_sentence_hi": "मैं ठीक हूँ, धन्यवाद।"
               }
@@ -795,7 +1413,10 @@
               "points": 10,
               "content": {
                 "source_text_hi": "मेरा नाम राहुल है।",
-                "acceptable_answers_en": ["My name is Rahul.", "My name is Rahul"],
+                "acceptable_answers_en": [
+                  "My name is Rahul.",
+                  "My name is Rahul"
+                ],
                 "hint_en": "Introduce yourself as Rahul."
               }
             },
@@ -811,6 +1432,101 @@
                 "correct_answer": false,
                 "explanation_en": "'पिता' means 'Father', not 'Mother'. 'Mother' means 'माँ'.",
                 "explanation_hi": "'पिता' का मतलब 'Father' होता है, 'Mother' नहीं। 'Mother' का मतलब 'माँ' होता है।"
+              }
+            },
+            {
+              "id": "act_a1_01_01_08_07",
+              "type": "dialogue",
+              "instruction_en": "Read through this conversation between two friends meeting for the first time.",
+              "instruction_hi": "दो दोस्तों की पहली मुलाकात की बातचीत पढ़ें।",
+              "points": 10,
+              "content": {
+                "user_role": "priya",
+                "turns": [
+                  {
+                    "turn_number": 1,
+                    "character_id": "amit",
+                    "text_en": "Hello! My name is Amit.",
+                    "text_hi": "नमस्ते! मेरा नाम अमित है।",
+                    "transliteration": "heh-LOW! mai neim iz Amit"
+                  },
+                  {
+                    "turn_number": 2,
+                    "character_id": "priya",
+                    "text_en": "Hi Amit! My name is Priya. Nice to meet you.",
+                    "text_hi": "हाय अमित! मेरा नाम प्रिया है। आपसे मिलकर खुशी हुई।",
+                    "transliteration": "hai Amit! mai neim iz Priya. nais too meet yoo"
+                  },
+                  {
+                    "turn_number": 3,
+                    "character_id": "amit",
+                    "text_en": "Nice to meet you too! How are you?",
+                    "text_hi": "आपसे मिलकर भी खुशी हुई! आप कैसी हैं?",
+                    "transliteration": "nais too meet yoo too! hau aar yoo"
+                  },
+                  {
+                    "turn_number": 4,
+                    "character_id": "priya",
+                    "text_en": "I am fine, thank you. And you?",
+                    "text_hi": "मैं ठीक हूँ, धन्यवाद। और आप?",
+                    "transliteration": "ai em fain, thaenk yoo. aend yoo"
+                  },
+                  {
+                    "turn_number": 5,
+                    "character_id": "amit",
+                    "text_en": "I am good! What is your favorite color?",
+                    "text_hi": "मैं अच्छा हूँ! आपका पसंदीदा रंग कौन सा है?",
+                    "transliteration": "ai em gud! vot iz yor FAY-vrit KUH-ler"
+                  },
+                  {
+                    "turn_number": 6,
+                    "character_id": "priya",
+                    "text_en": "My favorite color is blue. Goodbye, Amit!",
+                    "text_hi": "मेरा पसंदीदा रंग नीला है। अलविदा, अमित!",
+                    "transliteration": "mai FAY-vrit KUH-ler iz bloo. gud-BAI, Amit"
+                  },
+                  {
+                    "turn_number": 7,
+                    "character_id": "amit",
+                    "text_en": "Goodbye, Priya! Have a nice day!",
+                    "text_hi": "अलविदा, प्रिया! आपका दिन शुभ हो!",
+                    "transliteration": "gud-BAI, Priya! haev a nais dei"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act_a1_01_01_08_08",
+              "type": "listen_choose",
+              "instruction_en": "Listen to the audio and choose what you heard.",
+              "instruction_hi": "ऑडियो सुनें और जो सुना वो चुनें।",
+              "points": 5,
+              "content": {
+                "audio_text": "Good morning",
+                "display_text_en": "Good morning",
+                "options": [
+                  {
+                    "id": "a",
+                    "text_en": "Good night",
+                    "text_hi": "शुभ रात्रि"
+                  },
+                  {
+                    "id": "b",
+                    "text_en": "Goodbye",
+                    "text_hi": "अलविदा"
+                  },
+                  {
+                    "id": "c",
+                    "text_en": "Good morning",
+                    "text_hi": "सुप्रभात"
+                  },
+                  {
+                    "id": "d",
+                    "text_en": "Thank you",
+                    "text_hi": "धन्यवाद"
+                  }
+                ],
+                "correct_option_id": "c"
               }
             }
           ]

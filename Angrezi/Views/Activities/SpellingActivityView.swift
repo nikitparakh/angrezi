@@ -9,11 +9,11 @@ struct SpellingActivityView: View {
     @State private var isCorrect = false
 
     private var correctSpelling: String {
-        activity.content.correctSpelling ?? activity.content.answer ?? activity.content.displayText ?? ""
+        activity.content.correctSpelling ?? activity.content.correctAnswerString ?? activity.content.displayTextEn ?? ""
     }
 
     private var displayWord: String {
-        activity.content.displayText ?? activity.content.hindiEquivalent ?? ""
+        activity.content.displayTextHi ?? activity.content.displayTextEn ?? ""
     }
 
     var body: some View {
@@ -24,7 +24,7 @@ struct SpellingActivityView: View {
 
             // Word display and audio
             VStack(spacing: Theme.Spacing.md) {
-                AudioPlayButton(audioFile: activity.content.audioUrl ?? activity.content.audio, size: 64)
+                AudioPlayButton(audioFile: activity.content.audioUrl ?? activity.content.audio, englishText: correctSpelling, size: 64)
 
                 if !displayWord.isEmpty {
                     Text(displayWord)
@@ -32,7 +32,7 @@ struct SpellingActivityView: View {
                         .foregroundStyle(Theme.Colors.primary)
                 }
 
-                if let phonetic = activity.content.phonetic, !phonetic.isEmpty {
+                if let phonetic = activity.content.transliteration ?? activity.content.phoneticHint, !phonetic.isEmpty {
                     Text(phonetic)
                         .font(Theme.Typography.callout)
                         .foregroundStyle(Theme.Colors.textSecondary)

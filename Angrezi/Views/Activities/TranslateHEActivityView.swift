@@ -10,15 +10,19 @@ struct TranslateHEActivityView: View {
     @State private var isCorrect = false
 
     private var hindiSentence: String {
-        activity.content.hindiSentence ?? activity.content.displayText ?? activity.content.question ?? ""
+        activity.content.sourceTextHi ?? activity.content.displayTextHi ?? ""
     }
 
     private var correctAnswer: String {
-        activity.content.englishAnswer ?? activity.content.answer ?? ""
+        activity.content.acceptableAnswersEn?.first ?? activity.content.correctAnswerString ?? ""
+    }
+
+    private var acceptableAnswers: [String] {
+        activity.content.acceptableAnswersEn ?? [correctAnswer]
     }
 
     private var wordBank: [String] {
-        activity.content.wordBank ?? correctAnswer.components(separatedBy: " ")
+        activity.content.acceptableAnswers ?? correctAnswer.components(separatedBy: " ")
     }
 
     var body: some View {
@@ -88,8 +92,8 @@ struct TranslateHEActivityView: View {
     }
 
     private func check() {
-        let built = placedWords.joined(separator: " ")
-        isCorrect = built.lowercased() == correctAnswer.lowercased()
+        let built = placedWords.joined(separator: " ").lowercased()
+        isCorrect = acceptableAnswers.contains(where: { $0.lowercased() == built })
         withAnimation(.easeInOut(duration: 0.3)) { hasChecked = true }
         let feedback = isCorrect
             ? (activity.feedback?.correct?.displayHindi ?? "सही अनुवाद!")

@@ -10,11 +10,15 @@ struct TranslateEHActivityView: View {
     @State private var isCorrect = false
 
     private var englishSentence: String {
-        activity.content.englishSentence ?? activity.content.displayText ?? activity.content.question ?? ""
+        activity.content.sourceTextEn ?? activity.content.displayTextEn ?? ""
     }
 
     private var correctAnswer: String {
-        activity.content.hindiAnswer ?? activity.content.answer ?? ""
+        activity.content.acceptableAnswersHi?.first ?? activity.content.correctAnswerString ?? ""
+    }
+
+    private var acceptableAnswers: [String] {
+        activity.content.acceptableAnswersHi ?? [correctAnswer]
     }
 
     private var options: [MCQOption] {
@@ -50,7 +54,7 @@ struct TranslateEHActivityView: View {
                 VStack(spacing: Theme.Spacing.sm) {
                     ForEach(options) { option in
                         OptionButton(
-                            text: option.text,
+                            text: option.textHi ?? option.textEn,
                             isSelected: selectedOptionId == option.id,
                             state: mcqState(for: option)
                         ) {
@@ -94,18 +98,17 @@ struct TranslateEHActivityView: View {
 
     private func mcqState(for option: MCQOption) -> OptionButtonState {
         guard hasChecked else { return .normal }
-        if option.isCorrect { return .correct }
+        if option.id == activity.content.correctOptionId { return .correct }
         if option.id == selectedOptionId { return .incorrect }
         return .normal
     }
 
     private func check() {
         if useMCQ {
-            let correct = options.first(where: { $0.id == selectedOptionId })
-            isCorrect = correct?.isCorrect ?? false
+            isCorrect = selectedOptionId == activity.content.correctOptionId
         } else {
-            isCorrect = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
-                .lowercased() == correctAnswer.lowercased()
+            let trimmed = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+            isCorrect = acceptableAnswers.contains(where: { $0.lowercased() == trimmed })
         }
         withAnimation(.easeInOut(duration: 0.3)) { hasChecked = true }
         let feedback = isCorrect

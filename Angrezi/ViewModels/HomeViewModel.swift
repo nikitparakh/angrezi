@@ -39,6 +39,7 @@ final class HomeViewModel {
 
         currentStreak = streakService.currentStreak()
         hasPracticedToday = streakService.hasPracticedToday()
+        todayMinutes = streakService.todayMinutesPracticed()
 
         // Find continue lesson
         if let courseId = profile.currentCourseId,

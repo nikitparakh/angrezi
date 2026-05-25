@@ -60,11 +60,10 @@ struct SettingsView: View {
 
                     Spacer()
 
-                    NavigationLink(value: Route.settings) {
-                        EmptyView()
+                    NavigationLink(value: Route.profile) {
+                        Image(systemName: "chevron.right")
+                            .foregroundStyle(Theme.Colors.textSecondary)
                     }
-                    .frame(width: 0)
-                    .opacity(0)
                 }
                 .listRowInsets(EdgeInsets(top: 12, leading: 16, bottom: 12, trailing: 16))
             }

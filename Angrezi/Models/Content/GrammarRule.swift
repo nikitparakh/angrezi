@@ -1,12 +1,22 @@
 import Foundation
 
+// MARK: - GrammarExample
+
+struct GrammarExample: Codable, Hashable {
+    let en: String
+    let hi: String
+    let transliteration: String?
+}
+
 // MARK: - GrammarRuleDetail
 
 struct GrammarRuleDetail: Codable, Hashable {
+    let ruleEn: String?
     let ruleHi: String
-    let examples: [String]
+    let examples: [GrammarExample]
 
     enum CodingKeys: String, CodingKey {
+        case ruleEn = "rule_en"
         case ruleHi = "rule_hi"
         case examples
     }
@@ -15,13 +25,19 @@ struct GrammarRuleDetail: Codable, Hashable {
 // MARK: - GrammarMistake
 
 struct GrammarMistake: Codable, Hashable {
-    let wrong: String
+    let mistakeEn: String?
+    let mistakeHi: String?
+    let incorrect: String
     let correct: String
-    let explanationHi: String
+    let explanationEn: String?
+    let explanationHi: String?
 
     enum CodingKeys: String, CodingKey {
-        case wrong
+        case mistakeEn = "mistake_en"
+        case mistakeHi = "mistake_hi"
+        case incorrect
         case correct
+        case explanationEn = "explanation_en"
         case explanationHi = "explanation_hi"
     }
 }
@@ -34,8 +50,9 @@ struct GrammarRule: Codable, Hashable, Identifiable {
     let titleHi: String
     let cefrLevel: String
     let category: String
-    let explanation: LocalizedText
-    let hindiComparison: LocalizedText?
+    let descriptionEn: String?
+    let descriptionHi: String?
+    let hindiComparison: String?
     let rules: [GrammarRuleDetail]
     let commonMistakes: [GrammarMistake]
 
@@ -45,7 +62,8 @@ struct GrammarRule: Codable, Hashable, Identifiable {
         case titleHi = "title_hi"
         case cefrLevel = "cefr_level"
         case category
-        case explanation
+        case descriptionEn = "description_en"
+        case descriptionHi = "description_hi"
         case hindiComparison = "hindi_comparison"
         case rules
         case commonMistakes = "common_mistakes"

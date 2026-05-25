@@ -12,7 +12,7 @@ final class StreakService {
     /// Record practice for today. Creates or updates DailyStreak.
     func recordPractice(minutes: Int = 0, lessons: Int = 0, xp: Int = 0) {
         let today = Calendar.current.startOfDay(for: Date())
-        let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today)!
+        guard let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today) else { return }
 
         let descriptor = FetchDescriptor<DailyStreak>(
             predicate: #Predicate { streak in
@@ -54,7 +54,8 @@ final class StreakService {
 
             if streakDate == expectedDate {
                 count += 1
-                expectedDate = Calendar.current.date(byAdding: .day, value: -1, to: expectedDate)!
+                guard let prev = Calendar.current.date(byAdding: .day, value: -1, to: expectedDate) else { break }
+                expectedDate = prev
             } else if streakDate < expectedDate {
                 // Gap found — streak pauses here (doesn't reset to 0, just stops counting)
                 break
@@ -70,10 +71,23 @@ final class StreakService {
         return (try? modelContext.fetchCount(descriptor)) ?? 0
     }
 
+    /// Minutes practiced today
+    func todayMinutesPracticed() -> Int {
+        let today = Calendar.current.startOfDay(for: Date())
+        guard let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today) else { return 0 }
+
+        let descriptor = FetchDescriptor<DailyStreak>(
+            predicate: #Predicate { streak in
+                streak.date >= today && streak.date < tomorrow
+            }
+        )
+        return (try? modelContext.fetch(descriptor).first?.minutesPracticed) ?? 0
+    }
+
     /// Whether the user has practiced today
     func hasPracticedToday() -> Bool {
         let today = Calendar.current.startOfDay(for: Date())
-        let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today)!
+        guard let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today) else { return false }
 
         let descriptor = FetchDescriptor<DailyStreak>(
             predicate: #Predicate { streak in

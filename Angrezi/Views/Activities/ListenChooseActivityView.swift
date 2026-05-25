@@ -11,8 +11,8 @@ struct ListenChooseActivityView: View {
         activity.content.options ?? []
     }
 
-    private var correctOption: MCQOption? {
-        options.first(where: { $0.isCorrect })
+    private var correctOptionId: String? {
+        activity.content.correctOptionId
     }
 
     var body: some View {
@@ -25,6 +25,7 @@ struct ListenChooseActivityView: View {
             VStack(spacing: Theme.Spacing.sm) {
                 AudioPlayButton(
                     audioFile: activity.content.audioUrl ?? activity.content.audio,
+                    englishText: activity.content.audioText ?? activity.content.displayTextEn,
                     size: 80
                 )
 
@@ -39,7 +40,7 @@ struct ListenChooseActivityView: View {
             VStack(spacing: Theme.Spacing.sm) {
                 ForEach(options) { option in
                     OptionButton(
-                        text: option.text,
+                        text: option.textEn,
                         isSelected: selectedOptionId == option.id,
                         state: optionState(for: option)
                     ) {
@@ -61,14 +62,14 @@ struct ListenChooseActivityView: View {
 
     private func optionState(for option: MCQOption) -> OptionButtonState {
         guard hasChecked else { return .normal }
-        if option.isCorrect { return .correct }
+        if option.id == correctOptionId { return .correct }
         if option.id == selectedOptionId { return .incorrect }
         return .normal
     }
 
     private func check() {
         withAnimation(.easeInOut(duration: 0.3)) { hasChecked = true }
-        let isCorrect = correctOption?.id == selectedOptionId
+        let isCorrect = correctOptionId == selectedOptionId
         let feedback = isCorrect
             ? (activity.feedback?.correct?.displayHindi ?? "बहुत अच्छा!")
             : (activity.feedback?.incorrect?.displayHindi ?? "फिर से सुनें")

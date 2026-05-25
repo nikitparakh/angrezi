@@ -14,7 +14,7 @@ final class LessonSequencer {
 
     var progress: Double {
         guard !lesson.activities.isEmpty else { return 0 }
-        return Double(currentIndex) / Double(lesson.activities.count)
+        return Double(scores.count) / Double(lesson.activities.count)
     }
 
     var totalScore: Int { scores.reduce(0) { $0 + $1.pointsEarned } }

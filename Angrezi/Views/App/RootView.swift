@@ -82,8 +82,12 @@ struct RootView: View {
             ConversationView()
         case .settings:
             SettingsView()
+        case .profile:
+            ProfileView()
         case .onboarding:
-            OnboardingContainerView(onComplete: {})
+            OnboardingContainerView(onComplete: {
+                router.popToRoot(tab: router.selectedTab)
+            })
         }
     }
 }

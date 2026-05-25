@@ -9,15 +9,15 @@ struct FillBlankActivityView: View {
     @State private var isCorrect = false
 
     private var sentence: String {
-        activity.content.sentenceWithBlank ?? "___"
+        activity.content.sentenceTemplateEn ?? "___"
     }
 
     private var correctAnswer: String {
-        activity.content.answer ?? ""
+        activity.content.correctAnswerString ?? ""
     }
 
     private var wordBank: [String] {
-        activity.content.wordBank ?? []
+        activity.content.acceptableAnswers ?? []
     }
 
     var body: some View {

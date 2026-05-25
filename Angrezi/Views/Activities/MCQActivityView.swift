@@ -11,15 +11,15 @@ struct MCQActivityView: View {
         activity.content.options ?? []
     }
 
-    private var correctOption: MCQOption? {
-        options.first(where: { $0.isCorrect })
+    private var correctOptionId: String? {
+        activity.content.correctOptionId
     }
 
     var body: some View {
         VStack(spacing: Theme.Spacing.lg) {
             InstructionHeader(text: activity.instructionHi)
 
-            if let question = activity.content.question {
+            if let question = activity.content.questionEn ?? activity.content.questionHi {
                 Text(question)
                     .font(Theme.Typography.title2)
                     .foregroundStyle(Theme.Colors.textPrimary)
@@ -32,7 +32,7 @@ struct MCQActivityView: View {
             VStack(spacing: Theme.Spacing.sm) {
                 ForEach(options) { option in
                     OptionButton(
-                        text: option.text,
+                        text: option.textEn,
                         isSelected: selectedOptionId == option.id,
                         state: optionState(for: option)
                     ) {
@@ -54,14 +54,14 @@ struct MCQActivityView: View {
 
     private func optionState(for option: MCQOption) -> OptionButtonState {
         guard hasChecked else { return .normal }
-        if option.isCorrect { return .correct }
+        if option.id == correctOptionId { return .correct }
         if option.id == selectedOptionId { return .incorrect }
         return .normal
     }
 
     private func check() {
         withAnimation(.easeInOut(duration: 0.3)) { hasChecked = true }
-        let isCorrect = correctOption?.id == selectedOptionId
+        let isCorrect = correctOptionId == selectedOptionId
         let feedback = isCorrect
             ? (activity.feedback?.correct?.displayHindi ?? "बहुत अच्छा!")
             : (activity.feedback?.incorrect?.displayHindi ?? "फिर से कोशिश करें")

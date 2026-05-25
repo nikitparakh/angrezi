@@ -11,5 +11,6 @@ enum Route: Hashable {
     case vocabularyDetail(vocabularyId: String)
     case conversation
     case settings
+    case profile
     case onboarding
 }

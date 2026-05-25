@@ -24,15 +24,15 @@ struct MatchPairsActivityView: View {
             HStack(alignment: .top, spacing: Theme.Spacing.md) {
                 // Left column (English)
                 VStack(spacing: Theme.Spacing.sm) {
-                    ForEach(pairs, id: \.left) { pair in
+                    ForEach(pairs, id: \.leftEn) { pair in
                         PairCell(
-                            text: pair.left,
-                            isSelected: selectedLeft == pair.left,
-                            isMatched: matchedPairs.contains(pair.left),
-                            isWrong: wrongPair == pair.left
+                            text: pair.leftEn,
+                            isSelected: selectedLeft == pair.leftEn,
+                            isMatched: matchedPairs.contains(pair.leftEn),
+                            isWrong: wrongPair == pair.leftEn
                         ) {
-                            guard !matchedPairs.contains(pair.left) else { return }
-                            selectedLeft = pair.left
+                            guard !matchedPairs.contains(pair.leftEn) else { return }
+                            selectedLeft = pair.leftEn
                             tryMatch()
                         }
                     }
@@ -61,19 +61,19 @@ struct MatchPairsActivityView: View {
         .padding(Theme.Spacing.md)
         .background(Theme.Colors.background.ignoresSafeArea())
         .onAppear {
-            shuffledRight = pairs.map(\.right).shuffled()
+            shuffledRight = pairs.map(\.rightHi).shuffled()
         }
     }
 
     private func isRightMatched(_ text: String) -> Bool {
-        pairs.first(where: { $0.right == text && matchedPairs.contains($0.left) }) != nil
+        pairs.first(where: { $0.rightHi == text && matchedPairs.contains($0.leftEn) }) != nil
     }
 
     private func tryMatch() {
         guard let left = selectedLeft, let right = selectedRight else { return }
         attempts += 1
 
-        let correct = pairs.first(where: { $0.left == left })?.right == right
+        let correct = pairs.first(where: { $0.leftEn == left })?.rightHi == right
         if correct {
             withAnimation(.easeInOut(duration: 0.3)) { matchedPairs.insert(left) }
             selectedLeft = nil

@@ -22,7 +22,7 @@ final class ContentService {
         }
 
         do {
-            let course = try ContentLoader.load(Course.self, from: "course_a1_01", in: "Content/courses")
+            let course = try ContentLoader.load(Course.self, from: "course_a1_01")
             courses = [course]
             cache.set(courses, for: "courses")
         } catch {
@@ -52,7 +52,7 @@ final class ContentService {
         }
 
         do {
-            let entries = try ContentLoader.loadArray(VocabularyEntry.self, from: "vocabulary_a1", in: "Content/vocabulary")
+            let entries = try ContentLoader.loadArray(VocabularyEntry.self, from: "vocabulary_a1")
             vocabulary = entries
             cache.set(vocabulary, for: "vocabulary")
         } catch {
@@ -78,7 +78,7 @@ final class ContentService {
         }
 
         do {
-            let rules = try ContentLoader.loadArray(GrammarRule.self, from: "grammar_a1", in: "Content/grammar")
+            let rules = try ContentLoader.loadArray(GrammarRule.self, from: "grammar_a1")
             grammarRules = rules
             cache.set(grammarRules, for: "grammar")
         } catch {

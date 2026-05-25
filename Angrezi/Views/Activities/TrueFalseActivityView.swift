@@ -8,15 +8,19 @@ struct TrueFalseActivityView: View {
     @State private var hasChecked = false
 
     private var statement: String {
-        activity.content.statement ?? activity.content.question ?? ""
+        activity.content.statementEn ?? ""
+    }
+
+    private var statementHi: String? {
+        activity.content.statementHi
     }
 
     private var isTrue: Bool {
-        activity.content.isTrue ?? true
+        activity.content.correctAnswerBool ?? true
     }
 
     private var explanation: String {
-        activity.content.explanation?.displayHindi ?? activity.content.explanation?.displayEnglish ?? ""
+        activity.content.explanationHi ?? activity.content.explanationEn ?? ""
     }
 
     var body: some View {
@@ -32,7 +36,7 @@ struct TrueFalseActivityView: View {
                     .foregroundStyle(Theme.Colors.textPrimary)
                     .multilineTextAlignment(.center)
 
-                if let hindiTranslation = activity.content.hindiTranslation, !hindiTranslation.isEmpty {
+                if let hindiTranslation = statementHi, !hindiTranslation.isEmpty {
                     Text(hindiTranslation)
                         .font(Theme.Typography.body)
                         .foregroundStyle(Theme.Colors.textSecondary)

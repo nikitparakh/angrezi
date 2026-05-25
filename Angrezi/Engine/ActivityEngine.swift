@@ -9,19 +9,20 @@ enum ActivityEngine {
     static func score(activity: Activity, userAnswer: String) -> ActivityScore {
         let maxPoints = activity.points
         switch activity.type {
-        case .mcq:
+        case .mcq, .listenChoose:
             return scoreMCQ(content: activity.content, userAnswer: userAnswer, maxPoints: maxPoints)
         case .fillBlank:
             return scoreFillBlank(content: activity.content, userAnswer: userAnswer, maxPoints: maxPoints)
         case .trueFalse:
             return scoreTrueFalse(content: activity.content, userAnswer: userAnswer, maxPoints: maxPoints)
-        case .translateEH, .translateHE:
-            return scoreTranslate(content: activity.content, userAnswer: userAnswer, maxPoints: maxPoints)
+        case .translateEH:
+            return scoreTranslateEH(content: activity.content, userAnswer: userAnswer, maxPoints: maxPoints)
+        case .translateHE:
+            return scoreTranslateHE(content: activity.content, userAnswer: userAnswer, maxPoints: maxPoints)
         case .spelling, .wordBuilder:
             return scoreSpelling(content: activity.content, userAnswer: userAnswer, maxPoints: maxPoints)
-        default:
-            // For interactive types (match_pairs, sentence_order, listen_repeat, etc.),
-            // scoring is handled by the view itself.
+        case .listenRepeat, .matchPairs, .sentenceOrder, .pictureMatch, .dialogue, .voiceCompare:
+            // Interactive types — scoring handled by the view itself
             return ActivityScore(
                 isCorrect: true,
                 pointsEarned: maxPoints,
@@ -33,13 +34,11 @@ enum ActivityEngine {
 
     // MARK: - Private Scorers
 
-    /// MCQ: check if userAnswer matches the id of the correct option.
     private static func scoreMCQ(content: ActivityContent, userAnswer: String, maxPoints: Int) -> ActivityScore {
-        guard let options = content.options else {
+        guard let correctId = content.correctOptionId else {
             return incorrectResult(maxPoints: maxPoints)
         }
-        let correctOption = options.first { $0.isCorrect }
-        let isCorrect = correctOption?.id == userAnswer
+        let isCorrect = correctId == userAnswer
         return ActivityScore(
             isCorrect: isCorrect,
             pointsEarned: isCorrect ? maxPoints : 0,
@@ -48,25 +47,25 @@ enum ActivityEngine {
         )
     }
 
-    /// FillBlank: check if userAnswer matches content.answer (case-insensitive, trimmed).
     private static func scoreFillBlank(content: ActivityContent, userAnswer: String, maxPoints: Int) -> ActivityScore {
-        guard let answer = content.answer else {
-            return incorrectResult(maxPoints: maxPoints)
+        let trimmed = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+
+        // Check against correctAnswer and acceptableAnswers
+        if let answer = content.correctAnswerString {
+            if trimmed == answer.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() {
+                return correctResult(maxPoints: maxPoints)
+            }
         }
-        let isCorrect = userAnswer
-            .trimmingCharacters(in: .whitespacesAndNewlines)
-            .caseInsensitiveCompare(answer.trimmingCharacters(in: .whitespacesAndNewlines)) == .orderedSame
-        return ActivityScore(
-            isCorrect: isCorrect,
-            pointsEarned: isCorrect ? maxPoints : 0,
-            maxPoints: maxPoints,
-            feedback: isCorrect ? correctFeedback : incorrectFeedback
-        )
+        if let acceptable = content.acceptableAnswers {
+            for ans in acceptable where trimmed == ans.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() {
+                return correctResult(maxPoints: maxPoints)
+            }
+        }
+        return incorrectResult(maxPoints: maxPoints)
     }
 
-    /// TrueFalse: check if userAnswer ("true"/"false") matches content.isTrue.
     private static func scoreTrueFalse(content: ActivityContent, userAnswer: String, maxPoints: Int) -> ActivityScore {
-        guard let expected = content.isTrue else {
+        guard let expected = content.correctAnswerBool else {
             return incorrectResult(maxPoints: maxPoints)
         }
         let userBool = userAnswer.lowercased() == "true"
@@ -79,38 +78,29 @@ enum ActivityEngine {
         )
     }
 
-    /// Translate: check userAnswer against acceptable answers (english or hindi depending on direction).
-    private static func scoreTranslate(content: ActivityContent, userAnswer: String, maxPoints: Int) -> ActivityScore {
-        let trimmedAnswer = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-
-        // Collect all acceptable answers
-        var acceptableAnswers: [String] = []
-        if let englishAnswer = content.englishAnswer {
-            acceptableAnswers.append(englishAnswer.lowercased())
+    private static func scoreTranslateEH(content: ActivityContent, userAnswer: String, maxPoints: Int) -> ActivityScore {
+        let trimmed = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        if let acceptable = content.acceptableAnswersHi {
+            for ans in acceptable where trimmed == ans.lowercased() {
+                return correctResult(maxPoints: maxPoints)
+            }
         }
-        if let hindiAnswer = content.hindiAnswer {
-            acceptableAnswers.append(hindiAnswer.lowercased())
-        }
-        if let answer = content.answer {
-            acceptableAnswers.append(answer.lowercased())
-        }
-
-        let isCorrect = acceptableAnswers.contains { acceptable in
-            trimmedAnswer == acceptable.trimmingCharacters(in: .whitespacesAndNewlines)
-        }
-        return ActivityScore(
-            isCorrect: isCorrect,
-            pointsEarned: isCorrect ? maxPoints : 0,
-            maxPoints: maxPoints,
-            feedback: isCorrect ? correctFeedback : incorrectFeedback
-        )
+        return incorrectResult(maxPoints: maxPoints)
     }
 
-    /// Spelling / WordBuilder: exact match on correct word or spelling (case-insensitive, trimmed).
-    private static func scoreSpelling(content: ActivityContent, userAnswer: String, maxPoints: Int) -> ActivityScore {
-        let trimmedAnswer = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+    private static func scoreTranslateHE(content: ActivityContent, userAnswer: String, maxPoints: Int) -> ActivityScore {
+        let trimmed = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        if let acceptable = content.acceptableAnswersEn {
+            for ans in acceptable where trimmed == ans.lowercased() {
+                return correctResult(maxPoints: maxPoints)
+            }
+        }
+        return incorrectResult(maxPoints: maxPoints)
+    }
 
-        // Check against correctSpelling or correctWord
+    private static func scoreSpelling(content: ActivityContent, userAnswer: String, maxPoints: Int) -> ActivityScore {
+        let trimmed = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+
         var expected: String?
         if let correctSpelling = content.correctSpelling {
             expected = correctSpelling
@@ -122,7 +112,7 @@ enum ActivityEngine {
             return incorrectResult(maxPoints: maxPoints)
         }
 
-        let isCorrect = trimmedAnswer == expectedWord.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        let isCorrect = trimmed == expectedWord.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
         return ActivityScore(
             isCorrect: isCorrect,
             pointsEarned: isCorrect ? maxPoints : 0,
@@ -138,12 +128,11 @@ enum ActivityEngine {
 
     // MARK: - Helpers
 
+    private static func correctResult(maxPoints: Int) -> ActivityScore {
+        ActivityScore(isCorrect: true, pointsEarned: maxPoints, maxPoints: maxPoints, feedback: correctFeedback)
+    }
+
     private static func incorrectResult(maxPoints: Int) -> ActivityScore {
-        ActivityScore(
-            isCorrect: false,
-            pointsEarned: 0,
-            maxPoints: maxPoints,
-            feedback: incorrectFeedback
-        )
+        ActivityScore(isCorrect: false, pointsEarned: 0, maxPoints: maxPoints, feedback: incorrectFeedback)
     }
 }
